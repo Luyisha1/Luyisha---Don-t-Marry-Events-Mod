@@ -1,0 +1,264 @@
+{
+  // ---EVENTS---
+
+  // THIRD-PERSON NARRATOR FOR EVENTS
+  "event.narrator.line1.part1": "You and ",
+  "event.narrator.line1.part2": " leave for Zuzu City before dawn.",
+  "event.narrator.line2": "There, you get married at the courthouse and return to your farm in Pelican Town shortly after.",
+  "event.narrator.line3": "Despite the simple and quick ceremony, your love has been joined in marriage...",
+  "event.narrator.line4.elliott": "But... what will the neighbors think about the wedding that didn't happen and the unexpected new spouse?",
+  "event.narrator.line4.abigail": "...but... what will the neighbors think about the wedding that didn't happen and the unexpected new spouse?",
+
+  // BACHELORS
+  // ELLIOTT (ID: 99123451)
+  "event.elliott.line1": "@, please forgive me for barging in like this, I know I shouldn't be here... not at this hour, and definitely not the night before your... wedding. $2",
+  "event.elliott.line2.part1": "But I feel like my heart will burst if I spend another second without talking to you… ",
+  "event.elliott.line2.part2": "I'm sure you think I've gone mad for what I'm about to say.... $2",
+  "event.elliott.line3.part1": "But the mere thought of seeing you walk down the aisle tomorrow with ",
+  "event.elliott.line3.part2": "... makes my entire being writhe in pain. It's as if you were slowly ending my own life... and I needed you to know my feelings... and my proposal. $4",
+  "event.elliott.line4": "Please, look into my eyes... Tell me this isn't our end. Leave everything behind and let our feelings finally come to the surface... I beg you, don't get married and run away with me. $4",
+  "event.elliott.question.part1": "What will you answer?#I can't stand another second of this farce... I love only you and will always be with you. Let's get out of here!#I think... you're right. The best thing is for me to talk to ",
+  "event.elliott.question.part2": " and cancel the wedding. Let's wait until tomorrow.#Elliott, you've had too much to drink tonight... you'd better go home.#How can you ask me such a thing?! Tomorrow is my wedding and I'm not going to ruin everything for you. I could never run away with you!",
+  "event.elliott.reply_accept": "Oh, my love! I knew your heart belonged to me... Don't look back, the future is ours and it doesn't matter what happens around us. Let's live our love! $4",
+  "event.elliott.reply_cancel": "Your words bring me back to life. I knew I had to come before you made a mistake... But we must leave now, before the sun exposes our secret and something unexpected happens. When we return, there will be time for explanations. Let's go! $1",
+  "event.elliott.reply_drunk.part1": "Do you think all my feelings only come to light because of the drink? $8",
+  "event.elliott.reply_drunk.part2": "I understand... I accept your rejection and I'll leave. I hope you're happy, my love. I wish you the best. $2",
+  "event.elliott.reply_reject": "Never...? Is that all you feel for me after what we've shared together? What a cruel choice of words... I see our love was just a mirage I let myself be foolishly blinded by... Goodbye. $5",
+
+  // SEBASTIAN (ID: 99123471)
+  "event.sebastian.line1.part1": "@, damn... I know I shouldn't be here. I know perfectly well it's crazy to show up at your house at this hour... and right the night before you marry ",
+  "event.sebastian.line1.part2": ". $2. But if I didn't come now, I simply… I don't know what I would have done. I probably would have left this damn place forever...",
+  "event.sebastian.line2": "I spent hours thinking about you. And yes… I've been smoking, despite what I told you, maybe more than I should. $3. But thinking that tomorrow you're going to tie yourself to someone else... makes me sick. I can't pretend I'm happy for you. I know you feel this too; you can't tell me what's between us is a lie. $4",
+  "event.sebastian.line3": "Look at me, I beg you. Don't condemn yourself to a life I know you don't want, nor condemn me to see you with someone else. Leave the farm keys, grab your jacket and let's go on the motorcycle tonight… finally far away. Let's forget about everyone. Just... don't get married tomorrow, please. $2",
+  "event.sebastian.question.part1": "What will you answer?#You're right, Sebastian. I don't want this wedding if it's not with you. Let's get out of here right now!#I love you, Sebastian. It's you I want. Let's wait until tomorrow, I'll talk to ",
+  "event.sebastian.question.part2": " face to face and cancel the wedding formally.#Seb… you smell too much like weed! And… you're not thinking straight. You're confused, go home and rest, you're dreaming.#What the hell are you talking about?! I can't believe you'd come into my house to mess with my head and try to confuse me the night before my wedding! What we had was a simple mistake. Leave now, I'd never run away with you!",
+  "event.sebastian.reply_accept": "A-are you serious? God... I felt like I was suffocating in this place, but with you... the idea of escaping doesn't feel like a stupid fantasy anymore. Hop on. Don't look back, the road is ours. $4",
+  "event.sebastian.reply_cancel.part1": "Whew… I'm so relieved to hear you feel the same, really… $1. But you won't be able to do it. Tomorrow ",
+  "event.sebastian.reply_cancel.part2": " is going to beg you, the whole town is going to get involved and they'll pressure you to go through with it. If we stay until dawn, we'll get caught in their drama.$2 We have to leave now, before anyone notices. Let's go. $1",
+  "event.sebastian.reply_late": "High...? Sure, surely everything I feel is just a side effect of the smoke or because I spend too much time alone in my basement, right? $0. Haha, how stupid I was. I get it... you've chosen. I thought we had something real, something so strong that the bubble of this miserable town could never understand…$2. but I see you prefer to fit into their perfect mold. Have a nice wedding. Forget I came. $6",
+  "event.sebastian.reply_reject": "A mistake...? Haha, what an idiot I've been. $1. What a messed up way to remind me of my place and show me I was just a pastime for you before your perfect wedding. $5. Don't worry, I won't bother you again with my 'delusions'. Keep your dream life. Goodbye. $3",
+
+  // SHANE (ID: 99123481)
+  "event.shane.line1.part1": "@... Damn, I'm sorry. I know I'm the last person who should burst into your house like this, and at this hour... the damn night before you marry ",
+  "event.shane.line1.part2": ". $2. But if I didn't come now... I think I would have ended up doing something worse.",
+  "event.shane.line2": "I've been at the Saloon all afternoon, looking at the bottom of a glass and thinking of you. That tomorrow you're going to join your life with someone else's... and the thought alone makes my stomach turn. I can't stand it! I know I'm a mess, but what happened between us... that connection... You can't look me in the eye and tell me it meant nothing. $4",
+  "event.shane.line3": "Don't throw yourself into that textbook life just to do the right thing. Screw everything... and run away with me tonight. We can start from scratch anywhere else, far from this town. I beg you... don't do it. Don't get married tomorrow. $4",
+  "event.shane.question.part1": "What will you answer?#You're right, Shane. I don't want this wedding… not if it's not with you. Let's get out of here right now!#I love you, Shane. It's you I want. Let's wait until tomorrow, I'll talk to ",
+  "event.shane.question.part2": " face to face and cancel the wedding formally.#Shane... you reek of beer and you're not in your right mind. You're talking nonsense because of the alcohol, go back to Marnie's and sleep it off.#What the hell is wrong with you?! I can't believe you'd come drunk to my house to make a scene the night before my wedding! What we had was something that shouldn't have happened, leave!",
+  "event.shane.reply_accept": "Are... are you serious? God, I thought you were going to send me to hell... I don't know where we'll go, but I swear I'll make it worth it. Don't pack anything, let's go before I wake up from this dream. The night is long, let's go! $4",
+  "event.shane.reply_cancel.part1": "It warms my soul to hear that, really... But it won't work if we wait. Tomorrow ",
+  "event.shane.reply_cancel.part2": " will break down, the whole town will look at you badly and you'll end up yielding out of guilt. If we stay until the sun comes up, we'll get into a pit we won't get out of. We have to disappear now, in the dark, before the town wakes up. Please, let's go. $1",
+  "event.shane.reply_drunk": "Drunk...? Sure, of course. It's easier to think I'm just the town alcoholic raving than to accept what's really happening, right? $2. How pathetic of me. You're right, I should have stayed at the bar. I thought what we had was real, that you saw something in me... Enjoy your perfect wedding. I won't bother you again. $2",
+  "event.shane.reply_reject": "It shouldn't have happened, huh?... Really, what an idiot I was. What a good way to remind me of how little I'm worth, even to you. So I was just a pastime for you before settling down with someone 'normal', right? You just see me as the town buffon you can laugh at. Don't worry, I'm leaving your precious house. Keep your damn perfect life. Goodbye. $5",
+
+  // BACHELORETTES
+  // ABIGAIL (ID: 99123461)
+  "event.abigail.line1": "@, I'm sorry for barging in like this... I know I shouldn't be here at this hour, and even less the night before your... wedding. $2. But I feel like if I don't tell you this right now, I'll regret it for the rest of my life...",
+  "event.abigail.line2": "I know you're going to think I've gone crazy for coming like this.... $2",
+  "event.abigail.line3.part1": "But the mere thought of seeing you tomorrow at the altar with ",
+  "event.abigail.line3.part2": "... breaks me inside. It's as if a part of me completely turned off... and I needed you to know what I feel... to know my proposal. $4",
+  "event.abigail.line4": "Please, look at me... Tell me this isn't what you really want. Leave everything behind, forget about others' expectations and escape with me tonight. $4",
+  "event.abigail.question.part1": "What will you answer?#I can't stand another second of this farce... I love only you and will be with you forever. Let's get out of here!#I think... you're right. It's best if I talk to ",
+  "event.abigail.question.part2": " and cancel the wedding. Let's wait until tomorrow.#Abby, it's very late and you're very upset... you'd better go home.#How can you ask me something like that?! In a few hours is my wedding. I could never run away with you!",
+  "event.abigail.reply_accept": "Really?! I knew we were destined to be together! Don't look back, don't think about anyone else... Let's go take on the world! $4",
+  "event.abigail.reply_cancel": "Yes! It's the best decision we've ever made. But we have to leave now, before the town wakes up and it becomes total chaos. When we're far away, we'll think about explanations. Let's go! $1",
+  "event.abigail.reply_late": "For me to go home? Do you really think this is just a tantrum or a fit...? $1#I understand... you've made your decision. I hope you're happy. I wish you the best. $2",
+  "event.abigail.reply_reject": "Wow... straight to the point, huh?... Is that all you have to say after what we've been through together? How stupid I was... I see ours was just a fantasy I made up all by myself... Goodbye. $5",
+
+  // HALEY (ID: 99123491)
+  "event.haley.line1.part1": "@! What on earth are you thinking?!... I'm sorry, I know it's crazy to walk into your house at this hour... and much less the night before your wedding with ",
+  "event.haley.line1.part2": " $2. But if I didn't come right now to tell you, I felt like I was going to go crazy in my room!",
+  "event.haley.line2": "I've been tossing and turning in bed for hours, looking at my dresses, our photos... and thinking of you. Thinking that tomorrow you're going to be at the altar with someone else and... I simply won't accept it! You can't do this to me. I know there's something real between us, a spark you'll never have with anyone else in this boring town. $4",
+  "event.haley.line3": "Don't settle for a boring life out of commitment. Leave your things, forget about the damn wedding... and run away with me tonight. We can go to the city, to the beach, anywhere... but together. I beg you, don't get married tomorrow. $4",
+  "event.haley.question.part1": "What will you answer?#You're right, Haley. This wedding makes no sense if it's not with you. Let's get out of here right now!#I love you, Haley. It's you I want. Let's wait until tomorrow, I'll talk to ",
+  "event.haley.question.part2": " face to face and cancel the wedding formally.#Haley... you've spent too much time with your ideas and obsessed with photos. You're confused, you'd better go home and rest.#What's wrong with you?! I can't believe you'd come to my house to throw a tantrum and try to ruin my night before my wedding! Leave now, I'd never run away with you!",
+  "event.haley.reply_accept.part1": "Really!? I knew you weren't going to make the mistake of marrying ",
+  "event.haley.reply_accept.part2": "! God, for a moment I thought I'd lose you... Don't pack old farm clothes, we'll buy new things on the way. Let's go before anyone sees us! $4",
+  "event.haley.reply_cancel.part1": "It makes me so happy to hear that... But no, you're crazy if you think we can wait until tomorrow.If you stay,",
+  "event.haley.reply_cancel.part2": " is going to make a scene, the whole town will get involved to give their opinion and you'll end up getting married out of pure social pressure. If we don't leave now, in secret, it'll be too late. We have to leave now. Let's go! $1",
+  "event.haley.reply_late": "Do you really think this is just a superficial whim of mine? How stupid I was to open up to you. I get it... you've made your decision. I thought you had really seen beyond my surface and that we shared something unique... but I see you prefer the monotonous farm life with someone who fits your routine better. Have a perfect wedding. Goodbye. $2",
+  "event.haley.reply_reject": "A tantrum...? You're a horrible person! What a disgusting way to play with my feelings and make me look like a fool. So everything we went through was just a cheap distraction before your perfect magazine wedding, right? Don't worry, you won't see my face again. Stay in your stupid town. Goodbye! $5",
+
+  // LEAH (ID: 99123501)
+  "event.leah.line1.part1": "@... I'm sorry. I know I have no right to show up at your house like this, breaking your peace at this hour... and even less the night before your wedding with ",
+  "event.leah.line1.part2": ". $2. But I was in my cabin, trying to create something, and every line, every shape I made... just reminded me of your face. I felt like if I didn't come to tell you right now, I'd regret it for the rest of my days.",
+  "event.leah.line2": "I've been walking in the forest for a while, breathing in the cold air and thinking of us. How my life changed since you arrived at the farm, and I can't accept that tomorrow you're getting married. I know there's a real connection between us, something pure and free that can't be forced or replicated with anyone else. $4",
+  "event.leah.line3": "I can't let you lock yourself into a structured and predictable life just because it's what's expected of you. I beg you, don't get married tomorrow… Leave the keys, take your backpack and run away with me tonight. We can go anywhere where we can be free and create our own path. $4",
+  "event.leah.question.part1": "What will you answer?#You're right, Leah. This wedding is just a farce... all I want is a future with you. Let's get out of here!#I love you, Leah. It's you I want. Let's wait until tomorrow, I'll talk to ",
+  "event.leah.question.part2": " calmly and cancel the wedding as it should be.#Leah, I appreciate you very much but I feel you're looking for a masterpiece in the wrong place. You're confused, you'd better go home and rest.#What's wrong with you?! How dare you come to my house to ask me this the night before my wedding?! Get out of here, I'd never run away with you!",
+  "event.leah.reply_accept": "Really...? I knew your heart didn't belong to that farce. Don't look back, the night is perfect to start a blank canvas. Our greatest adventure starts right now! Let's go. $4",
+  "event.leah.reply_cancel.part1": "It makes me so happy to hear you love me... But no, ",
+  "event.leah.reply_cancel.part2": " won't understand, and the whole town will try to stand in our way and convince you otherwise tomorrow. If we wait until dawn, we'll be caught in their net of commitments and it'll be too late. We have to leave now, under the stars, before the sun exposes our secret. Let's go! $1",
+  "event.leah.reply_late": "Confused...? Do you really think my feelings for you are just the result of some artistic delusion...? I understand... you've made your decision. I thought we shared a vision of the world, something wild and authentic... but I see you prefer the comfort of a life shaped by the farm and others' expectations. Have a nice wedding. Goodbye. $2",
+  "event.leah.reply_reject": "Never...? How cruel... and how stupid I was. I went through this once before and swore I'd never let anyone play with my heart again. I see that for you I was just a temporary muse before settling down with your perfect partner. Keep your beautiful, hypocritical wedding. Goodbye. $5",
+
+  // ---NPCS GOSSIP (DAY 1 TO 7 AFTER FLIGHT) ---
+  // ABIGAIL
+  "gossip.abigail.day1.part1": "Well, well... so you ended up running away with ",
+  "gossip.abigail.day1.part2": " ...$6# I wish I had the courage to escape all this like that and go looking for an adventure, like you two. $2",
+  "gossip.abigail.day5.part1": "Almost no one is talking about what happened anymore. How boring...$2# Although I suppose it's for the best, hehe $1# Hey, do you and ",
+  "gossip.abigail.day5.part2": " have plans to explore the mines sometime? Let me know if you go. $0",
+
+  // ALEX
+  "gossip.alex.day1.part1": "Did you really leave someone at the altar to run away with ",
+  "gossip.alex.day1.part2": "? $9# I don't know if you have guts or if you're losing your mind... $7# Anyway, I hope it was at least worth causing such a scene. $9",
+  "gossip.alex.day3.part1": "At least people are talking about something else besides the cancelled wedding now. $2# Are you going to go back to training or are you going to stay home all day with ",
+  "gossip.alex.day3.part2": "? You've got to keep moving! $1",
+
+  // CAROLINE
+  "gossip.caroline.day1.part1": "Oh, Yoba! The whole town was waiting in the square. You left us all speechless… Poor ",
+  "gossip.caroline.day1.part2": ". $2",
+  "gossip.caroline.day3.part1": "The square is quiet again, but the tension is still in the air. $2# I guess time heals everything, just give ",
+  "gossip.caroline.day3.part2": " some space. $0",
+
+  // CLINT
+  "gossip.clint.day1.part1": "I heard about your getaway with ",
+  "gossip.clint.day1.part2": ". $0# I guess some people are lucky enough to have someone fight for them like that... $2# I... well, whatever. Back to work. $2",
+  "gossip.clint.day5": "The materials are ready... $1# I guess life goes on the same for the rest of us, even if yours took a one-hundred-and-eighty-degree turn. $0",
+
+  // DEMETRIUS
+  "gossip.demetrius.day1": "The social dynamics of this town never cease to amaze me... $5# Running away to Zuzu City in the middle of the night to get married is, statistically, highly unusual. $3",
+  "gossip.demetrius.day6": "I've analyzed the conversation patterns of the villagers this week. $0# Interest in your escape event has decreased by 85%. Statistically, it has already ceased to be a relevant social anomaly, fortunately for you. $1",
+
+  // ELLIOTT
+  "gossip.elliott.day1.part1": "I've heard the rumors of your escape with ",
+  "gossip.elliott.day1.part2": "...$0# It is a story worthy of a tragic romance novel, indeed. $2",
+  "gossip.elliott.day4": "The whirlpool of scandal is beginning to lose its strength... $0# The town resumes its monotonous rhythm, though the echo of your romantic escape will resonate in my writings a while longer. $1",
+
+  // EMILY
+  "gossip.emily.day1.part1": "The energies in the town are completely revolutionized! $6# Running away with ",
+  "gossip.emily.day1.part2": " under the moonlight was an act of pure passion. $0# I hope your paths are filled with cosmic light! $1",
+
+  // EVELYN
+  "gossip.evelyn.day1.part1": "Oh, dear... young love is so impetuous. I hope ",
+  "gossip.evelyn.day1.part2": " isn't suffering too much from all this. $2",
+
+  // GEORGE
+  "gossip.george.day1": "What a lack of respect! The whole town wasting time in the square for nothing... $3# In my day, you got married the way Yoba intended and left those modern nonsense alone. $0# Bah! $3",
+  "gossip.george.day3": "Bah! Are they still on about the escape? $3# At your age people have too much energy for nonsense. Bring some wood for the fire and stop the drama, come on! $3",
+
+  // GUS
+  "gossip.gus.day1.part1": "Wow, what a surprise about your escape with ",
+  "gossip.gus.day1.part2": "! $0# At the Saloon they talk about nothing else. $1# Well, as long as you're happy, that's what counts. Drop by later for some dinner! $0",
+
+  // HALEY
+  "gossip.haley.day1.part1": "I can't believe you ran away with ",
+  "gossip.haley.day1.part2": " in the middle of the night. How crazy! $7# I mean, leaving ",
+  "gossip.haley.day1.part3": " at the altar was super cruel... $2# Though... I guess it's a bit exciting. Like a movie. $6",
+  "gossip.haley.day2": "My sister keeps saying it was an act of 'cosmic liberation' or something... $7# To me, you just didn't want to pay for the reception. What madness. $11",
+
+  // HARVEY
+  "gossip.harvey.day1.part1": "Goodness, I'm glad you're okay! I was worried something might have happened to you on the road. $8# Running away with ",
+  "gossip.harvey.day1.part2": " like that must have been very stressful for your heart rate... $2# Please, be more careful and don't leave without letting us know next time. $0",
+
+  // JAS
+  "gossip.jas.day1.part1": "@, why wasn't there a wedding in the end...? We were waiting in the square with ",
+  "gossip.jas.day1.part2": ". $2# Aunt Marnie told me that ",
+  "gossip.jas.day1.part3": " came to get you in secret and you ran away... $3# Was it a game of hide and seek? $2",
+
+  // JODI
+  "gossip.jodi.day1.part1": "Heavens! The whole town was waiting... $2# Running away with ",
+  "gossip.jodi.day1.part2": " to Zuzu City in the middle of the night to get married in secret... $2# How scandalous. $4",
+  "gossip.jodi.day4": "Well, at least the formal clothes are clean and back in the closet. $0# What a relief that the waters are calming. Scandals exhaust me twice as much. $2",
+
+  // LEAH
+  "gossip.leah.day1.part1": "I was stunned when we found out! $6# Breaking with social conventions and leaving with ",
+  "gossip.leah.day1.part2": " like that... it's a very brave act. $0# Life is too short to live someone else's dream. I wish you the best! $1",
+  "gossip.leah.day6": "The forest is beautiful today, @. $1# I'm glad to see the atmosphere in town has returned to normal. True happiness is built day by day, far from the noise. $0",
+
+  // LEWIS
+  "gossip.lewis.day1.part1": "As mayor, organizing a wedding takes effort and a lot of public expense... $3# Running away with ",
+  "gossip.lewis.day1.part2": " is a lack of respect for me and the town, especially for ",
+  "gossip.lewis.day1.part3": ". $4# I don't know what your grandfather would think of this... $2",
+  "gossip.lewis.day2": "I'm still getting complaints about the altar... $3# I hope you at least clean up the public relations disaster you've left in this town, @. $4",
+  "gossip.lewis.day7.part1": "I hope life on the farm is going well with ",
+  "gossip.lewis.day7.part2": ", @. $0# The costs of the square have already been archived. Let's focus on the town's future. $1",
+
+  // LINUS
+  "gossip.linus.day1.part1": "I heard the rumors of your departure with ",
+  "gossip.linus.day1.part2": ". $3# The laws and weddings of the town are cages for some spirits. $1# If your heart asked you to run free elsewhere, you did well to listen to your instinct. $0",
+
+  // MARNIE
+  "gossip.marnie.day1.part1": "Oh, my soul... such drama at the altar. $2# Although I must admit that leaving everything behind for ",
+  "gossip.marnie.day1.part2": " has been very romantic... just like in my novels. $1",
+  "gossip.marnie.day2.part1": "I ran into ",
+  "gossip.marnie.day2.part2": " a while ago... $2# They look heartbroken, poor thing... Be sure to talk calmly about all this when things settle down, @. $3",
+
+  // MARU
+  "gossip.maru.day1.part1": "What a technical mess in the square! Nobody understood anything. $9# Though thinking about it, running away with ",
+  "gossip.maru.day1.part2": " to Zuzu City sounds like quite an adventure. $6# I just hope you two are okay and haven't broken any hearts permanently! $7",
+
+  // PAM
+  "gossip.pam.day1.part1": "I heard you ran away to Zuzu City with ",
+  "gossip.pam.day1.part2": " $4# Quite a drama you have going on at the farm. $1",
+  "gossip.pam.day4": "What a week of gossip at the Saloon, people don't know what to make up about your trip to Zuzu City anymore. $4# Anyway, pour me another beer, Gus... $1",
+
+  // PENNY
+  "gossip.penny.day1.part1": "Oh... I don't really know what to say. The whole town was very excited about the ceremony. $2# Running away with ",
+  "gossip.penny.day1.part2": " like that must have required a lot of built-up feelings... $2# I just hope that ",
+  "gossip.penny.day1.part3": " is doing okay... $3",
+  "gossip.penny.day3": "I've been trying to keep the children distracted with lessons so they don't ask about the wedding and the cake anymore!... $1# Anyway, I truly hope you are finding peace on the farm after all the commotion. $5",
+
+  // PIERRE
+  "gossip.pierre.day1.part1": "What a disaster! Caroline and I had a gift ready and everything... $2# Running away with ",
+  "gossip.pierre.day1.part2": " has left the town in absolute shock. $4# I hope you at least remember to stop by the shop to buy seeds for the farm... $4",
+  "gossip.pierre.day2.part1": "Well... what's done is done. I just hope you and ",
+  "gossip.pierre.day2.part2": " come buy supplies for your new home here. $0# Business can't stop for romantic drama. $1",
+
+  // ROBIN
+  "gossip.robin.day1.part1": "What a mess! $1# Well... at least I hope you and ",
+  "gossip.robin.day1.part2": " are happy on the farm. $4",
+  "gossip.robin.day5.part1": "Hey, @! I've been thinking about blueprints to improve the farmhouse now that there are two of you. $0# If you need space for ",
+  "gossip.robin.day5.part2": ", you know where to find me. $1",
+
+  // SAM
+  "gossip.sam.day1.part1": "Whoa! Is it true you escaped to Zuzu City with ",
+  "gossip.sam.day1.part2": "? How crazy. $8",
+  "gossip.sam.day2": "Dude, Sebastian and I were talking about your escape all night! $1# It sounds like something out of an action movie. Was there a chase or something? $8",
+
+  // SANDY
+  "gossip.sandy.day1.part1": "@! Emily told me you ran away with ",
+  "gossip.sandy.day1.part2": " right before the wedding?! $0# Oh, Yoba, I wish I had been in Pelican Town to see the look on everyone's faces in the square! $0# That's real love right there, honey! How romantic! $1",
+
+  // SEBASTIAN
+  "gossip.sebastian.day1.part1": "Heh... so you threw the wedding out the window and ran away with ",
+  "gossip.sebastian.day1.part2": "... $0# I won't lie, leaving the whole town standing in the square was pretty awesome to see. $0# You've got guts. $1",
+
+  // SHANE
+  "gossip.shane.day1.part1": "What a drama you caused with ",
+  "gossip.shane.day1.part2": ". $3# The whole town in the square looking like idiots waiting for you to show up... $0# Anyway, at least you had the courage to do what you really wanted. I would have had a beer and moved on. $2",
+  "gossip.shane.day4": "People in this town drown in a glass of water. $2# You went with who you wanted, that's it. I don't know why they make such a big deal out of it. $5",
+
+  // VINCENT
+  "gossip.vincent.day1.part1": "Hey @! Why wasn't there wedding cake? $2# Mom made me put on uncomfortable clothes for nothing! $2# She says you went to Zuzu City with ",
+  "gossip.vincent.day1.part2": "... did you bring me a toy from there? $3",
+  "gossip.vincent.day6": "@! The shopkeeper told me there won't be a party anymore... $2# Well, whatever. Look at the bug I found in the river yesterday! $1",
+
+  // WILLY
+  "gossip.willy.day1": "By Yoba's beard... I've seen some strong storms in this town, but the commotion of your wedding beats them all. $3",
+  "gossip.willy.day7": "The sea always calms down after the worst of storms, lad^The sea always calms down after the worst of storms, lass. $3# The waters have returned to their course. How about you leave the drama on land and come fish for a bit? $1",
+
+  // WIZARD
+  "gossip.wizard.day1": "The stars foretold a sudden change in your destiny. The magic of love is chaotic and capricious, young one. $0",
+  "gossip.wizard.day7": "Old destiny has been rewritten completely. The threads of the cosmos have tightened again into a firm position. $0# Don't look back, farmer. Your current path is the correct one. $0",
+
+  // ---EX-FIANCÉS REACTION---
+  "stoodup.part1": "Don't talk to me. You made a fool out of me in front of the whole town... $5# Go be with ",
+  "stoodup.part2": ", that's why you left me at the altar, isn't it? I don't want to see you again. $2",
+  "stoodup.gift_reject": "I don't want anything from you. Save your gifts for ",
+  "stoodup.gift_reject_suffix": ". $5",
+  "stoodup.flower_dance_reject": "I have no intention of dancing with you after what you did. Find someone else. $5",
+  "stoodup.gift_reject_fallback": "Don't talk to me. I don't want anything from you.",
+
+  // --- CONFIGURATION MENU (GMCM) ---
+  "config.HouseType.name": "House Type",
+  "config.HouseType.description": "Select the upgrade level of your house or cabin to configure the event.",
+  "config.HouseType.values.Upgraded Farmhouse 1": "Upgraded Farmhouse 1",
+  "config.HouseType.values.Upgraded Farmhouse 2 & 3": "Upgraded Farmhouse 2 & 3",
+  "config.GossipDays.name": "Gossip Days",
+  "config.GossipDays.description": "Define how many days the villagers' gossip about the escape lasts (minimum 1 day, maximum 7 days).",
+
+  // --- SOCIAL TAB TAB ---
+  "label.exprometida": "Ex-fiancée",
+  "label.exprometido": "Ex-fiancé"
+}

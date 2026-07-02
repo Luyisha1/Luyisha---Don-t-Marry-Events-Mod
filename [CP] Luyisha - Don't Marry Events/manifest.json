@@ -1,0 +1,25 @@
+{
+  "Name": "Don't Marry Events",
+  "Author": "Luyisha",
+  "Version": "1.0.0",
+  "Description": "Adds a dramatic event the night before your wedding where your lovers ask you to run away with them.",
+  "UniqueID": "Luyisha.Dont_Marry_Events",
+  "UpdateKeys": [ "Nexus:ID_DE_TU_MOD" ],
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "Pathoschild.ContentPatcher",
+      "MinimumVersion": "1.13.0"
+    },
+    {
+      "UniqueID": "Luyisha.TokenProvider",
+      "MinimumVersion": "1.0.0"
+    },
+    {
+      "UniqueID": "spacechase0.GenericModConfigMenu",
+      "IsRequired": false
+    }
+  ]
+}

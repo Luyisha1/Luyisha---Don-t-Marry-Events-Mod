@@ -1,0 +1,8 @@
+# Excluir carpetas de compilación de .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+# Archivos de sistema
+.DS_Store
+Thumbs.db

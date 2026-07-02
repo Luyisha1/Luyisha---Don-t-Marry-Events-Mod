@@ -1,0 +1,13 @@
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\net6.0\TokenProvider.deps.json
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\net6.0\TokenProvider.dll
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\net6.0\TokenProvider.pdb
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\Source\obj\Debug\net6.0\TokenProvider.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\Source\obj\Debug\net6.0\TokenProvider.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\Source\obj\Debug\net6.0\TokenProvider.AssemblyInfoInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\Source\obj\Debug\net6.0\TokenProvider.AssemblyInfo.cs
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\Source\obj\Debug\net6.0\TokenProvider.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\Source\obj\Debug\net6.0\TokenPro.0B4BE120.Up2Date
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\Source\obj\Debug\net6.0\TokenProvider.dll
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\Source\obj\Debug\net6.0\refint\TokenProvider.dll
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\Source\obj\Debug\net6.0\TokenProvider.pdb
+C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\mods\Luyisha - Token Provider\Source\obj\Debug\net6.0\ref\TokenProvider.dll

@@ -1,0 +1,269 @@
+{
+  // ---EVENTOS---
+
+  // NARRADOR EN 3º PERSONA DE EVENTOS
+  "event.narrator.line1.part1": "Tú y ",
+  "event.narrator.line1.part2": " vais a Ciudad Zuzu antes de que llegue el amanecer.",
+  "event.narrator.line2": "Allí os casáis en el juzgado y volvéis a tu granja en Pelican Town al tiempo después.",
+  "event.narrator.line3": "Pese a lo simple y rápido de la celebración, vuestro amor ha quedado unido en matrimonio...",
+  "event.narrator.line4.elliott": "Pero... ¿Qué pensarán los vecinos sobre la boda que no ocurrió y la nueva inesperada?",
+  "event.narrator.line4.abigail": "...pero... ¿Qué pensarán los vecinos sobre la boda que no ocurrió y la nueva inesperada?",
+
+  // SOLTEROS
+  // ELLIOTT (ID: 99123451)
+  "event.elliott.line1": "@, disculpame por entrar así, sé que no debería estar aquí... no a estas horas, y definitivamente no la noche antes de tu...boda. $2",
+  "event.elliott.line2.part1": "Pero siento como mi corazón explotará si paso un segundo más sin hablar contigo… ",
+  "event.elliott.line2.part2": "Estoy seguro que pensarás que he caído en la locura por lo que estoy a punto de decir.... $2",
+  "event.elliott.line3.part1": "Pero la sola idea de verte caminar hacia el altar mañana con ",
+  "event.elliott.line3.part2": "... hace que todo mi ser se retuerza de dolor, es como si estuvieras acabando con mi propia vida lentamente... y necesitaba que supieras mis sentimientos...y mi propuesta $4",
+  "event.elliott.line4": "Por favor, mírame a los ojos... Dime que este no es nuestro final. Deja todo atrás y deja que nuestros sentimientos por fin salgan a la superficie... Te lo ruego, no te cases y huye conmigo. $4",
+  "event.elliott.question.part1": "¿Qué le responderás?#No soporto un segundo más de esta farsa... Te amo solo a ti y estaré siempre contigo. ¡Vámonos de aquí!# Creo que...tienes razón. Lo mejor es que hable con ",
+  "event.elliott.question.part2": " y cancele la boda. Esperemos a mañana.#Elliott, has bebido demasiado esta noche... lo mejor es que te vayas a casa.#¡¿Cómo puedes pedirme algo así?! Mañana es mi boda y no voy a echarlo todo a perder por ti. ¡Jamás podría huir contigo!",
+  "event.elliott.reply_accept": "¡Oh, mi amor! Sabía que tu corazón me pertenecía... No mires atrás, el futuro es nuestro y no importa lo que suceda alrededor. ¡Vamos a vivir nuestro amor! $4",
+  "event.elliott.reply_cancel": "Tus palabras me devuelven la vida. Sabía que debía venir antes de que cometieras un error... Pero debemos irnos ahora, antes de que el sol descubra nuestro secreto y pueda ocurrir algo inesperado. Cuando volvamos ya habrá tiempo para explicaciones. ¡Vamos! $1",
+  "event.elliott.reply_drunk.part1": "¿Crees que todos mis sentimientos solo salen a la luz por culpa de la bebida? $8",
+  "event.elliott.reply_drunk.part2": "Entiendo... acepto tu renuncia y me iré. Espero seas feliz, mi amor. Te deseo lo mejor. $2",
+  "event.elliott.reply_reject": "¿Jamás...? ¿Eso es todo lo que sientes por mí después de lo que hemos compartido juntos? Qué cruel elección de palabras... Veo que nuestro amor solo fue un espejismo por el que me deje cegar tontamente... Adiós. $5",
+
+  // SEBASTIAN (ID: 99123471)
+  "event.sebastian.line1.part1": "@, Mierda... Sé que no debería estar aquí. Sé perfectamente que es una locura aparecer en tu casa a estas horas... y justo la noche antes de que te cases con ",
+  "event.sebastian.line1.part2": ". $2. Pero si no venía ahora, simplemente… No sé qué habría hecho. Seguramente me habría ido hasta dejar atrás este maldito lugar para siempre...",
+  "event.sebastian.line2": "Estuve horas pensando en ti. Y si… He estado fumando, a pesar de lo que te dije, tal vez más de lo que debería $3. Pero pensar que mañana te vas a amarrar a alguien más... me enferma. No puedo fingir que me alegro por ti. Sé que tú también sientes esto; no puedes decirme que lo que hay entre nosotros es una mentira. $4",
+  "event.sebastian.line3": "Mírame, te lo ruego, No te condenes a una vida que se que no deseas, ni me condenes a mí a verte con otra persona. Deja las llaves de la granja, toma tu chaqueta y vámonos en la moto esta noche… lejos finalmente. Olvidémonos de todos. Solo... no te cases mañana, por favor. $2",
+  "event.sebastian.question.part1": "¿Qué le responderás?#Tienes razón, Sebastian. No quiero esta boda si no es contigo. ¡Vámonos de aquí ahora mismo!#Te amo, Sebastian. Es a ti a quien quiero. Esperemos a mañana, hablaré con ",
+  "event.sebastian.question.part2": " de frente y cancelaré la boda formalmente.#Seb… ¡hueles demasiado a hierba! Y… no estás pensando lo que dices. Estás confundido, vuelve a casa y descansa, estás delirando.#¡¿De qué mierda hablas?! ¡No puedo creer que vengas a meterte en mi casa a romperme la cabeza e intentar confundirme la noche antes de mi boda! Lo nuestro fue un simple error, ¡Vete ya, jamás huiría contigo!",
+  "event.sebastian.reply_accept": "¿L-lo dices en serio? Dios... sentía que me estaba asfixiando en este lugar, pero contigo... la idea de escapar ya no se siente como una fantasía estúpida. Súbete. No mires atrás, la carretera es nuestra. $4",
+  "event.sebastian.reply_cancel.part1": "Uff… Me alivia saber que sientes lo mismo, de verdad… $1. Pero no vas a poder hacerlo. Mañana ",
+  "event.sebastian.reply_cancel.part2": " te va a rogar, el pueblo entero se va a meter y te van a presionar para que sigas adelante. Si nos quedamos a que amanezca, nos van a atrapar en su drama.$2 Tenemos que irnos ya, antes de que alguien se dé cuenta. Vamos. $1",
+  "event.sebastian.reply_late": "¿Drogado...? Claro, seguramente todo lo que siento es un simple efecto del humo o porque paso demasiado tiempo solo en mi sótano, ¿no? $0. Jaja qué estúpido fui. Entiendo... ya y elegirte.^Jaja qué estúpido fui. Entiendo... ya elegiste. Pensé que teníamos algo real, algo tan fuerte que la burbuja de este pueblo miserable nunca podría entender…$2. pero veo que prefieres encajar en su molde perfecto. Que tengas una bonita boda. Olvida que vine. $6",
+  "event.sebastian.reply_reject": "¿Un error...? Jaja menudo imbécil he sido $1. Qué manera tan jodida de recordarme mi lugar y demostrarme que solo fui un pasatiempo para ti antes de tu boda perfecta $5. No te preocupes, no volveré a molestarte con mis 'delirios'. Quédate con tu vida de ensueño. Adiós. $3",
+
+  // SHANE (ID: 99123481)
+  "event.shane.line1.part1": "@... Joder, lo siento. Sé que soy el menos indicado para irrumpir en tu casa así, y menos a estas horas... la maldita noche antes de que te cases con ",
+  "event.shane.line1.part2": ". $2. Pero si no venía ahora... creo que habría terminado haciendo una estupidez peor.",
+  "event.shane.line2": "Llevo toda la tarde en el Saloon, mirando el fondo de un vaso y pensando en ti. En que mañana vas a unir tu vida a la de otra persona... y la sola idea me revuelve el estómago. ¡No puedo soportarlo! Sé que soy un desastre, pero lo que pasó entre nosotros... esa conexión... No me puedes mirar a los ojos y decirme que no significó nada. $4",
+  "event.shane.line3": "No te lances a esa vida de manual solo por hacer lo correcto. Manda todo al demonio... y huye conmigo esta noche. Podemos empezar de cero en cualquier otra parte, lejos de este pueblo. Te lo ruego... no lo hagas. No te cases mañana. $4",
+  "event.shane.question.part1": "¿Qué le responderás?#Tienes razón, Shane. No quiero esta boda… no si no es contigo. ¡Vámonos de aquí ahora mismo!#Te amo, Shane. Es a ti a quien quiero. Esperemos a mañana, hablaré con ",
+  "event.shane.question.part2": " de frente y cancelaré la boda formalmente.#Shane... apestas a cerveza y no estás en tus cabales. Estás diciendo tonterías por el alcohol, vuelve a casa de Marnie y duerme la borrachera.#¡¿Pero qué demonios te pasa?! ¡No puedo creer que vengas borracho a mi casa a montarme una escena la noche antes de mi boda! Lo nuestro fue algo que no debió suceder, ¡vete!",
+  "event.shane.reply_accept": "¿Lo... lo dices en serio? Dios, pensaba que me ibas a mandar al diablo... No sé a dónde iremos, pero juro que haré que valga la pena. No empaques nada, vámonos antes de que me despierte de este sueño. La noche es larga, ¡vamos! $4",
+  "event.shane.reply_cancel.part1": "Me alegra el alma oír eso, de verdad... Pero no va a funcionar si esperamos. Mañana ",
+  "event.shane.reply_cancel.part2": " se va a romper, todo el pueblo te va a mirar mal y terminarás cediendo por culpa. Si nos quedamos a que salga el sol, nos meteremos en un pozo del que no saldremos. Tenemos que desaparecer ya, en la oscuridad, antes de que el pueblo se despierte. Por favor, vamos. $1",
+  "event.shane.reply_drunk": "¿Borracho...? Claro, por supuesto. Es más fácil pensar que solo soy el alcohólico del pueblo delirando que aceptar lo que de verdad pasa, ¿no? $2. Qué patético soy. Tienes razón, debí haberme quedado en la barra del bar. Pensé que lo que teníamos era real, que habías visto algo en mí...Disfruta de tu boda perfecta. No volveré a molestarte. $2",
+  "event.shane.reply_reject": "¿No debió suceder, eh?… De verdad, qué idiota fui. Qué buena manera de recordarme lo poco que valgo, incluso para ti. O sea que solo fui un pasatiempo para ti antes de sentar cabeza con alguien 'normal', ¿verdad? Solo me ves como el bufón del pueblo del que te puedes burlar libremente. No te preocupes, ya me largo de tu preciosa casa. Quédate con tu maldita vida perfecta. Adiós. $5",
+
+  // SOLTERAS
+  // ABIGAIL (ID: 99123461)
+  "event.abigail.line1": "@, lo siento por entrar así de golpe... Sé que no debería estar aquí a estas horas, y menos la noche antes de tu... boda $2. Pero siento que si no te digo esto ahora mismo, me voy a arrepentir el resto de mi vida... ",
+  "event.abigail.line2": "Sé que vas a pensar que me he vuelto loca por venir así.... $2",
+  "event.abigail.line3.part1": "Pero la sola idea de verte mañana en el altar con ",
+  "event.abigail.line3.part2": "... me rompe por dentro. Es como si una parte de mí se apagara por completo... y necesitaba que supieras lo que siento... que supieras mi propuesta. $4",
+  "event.abigail.line4": "Por favor, mírame... Dime que esto no es lo que quieres de verdad. Deja todo atrás, olvídate de las expectativas de los demás y escapa conmigo esta noche. $4",
+  "event.abigail.question.part1": "¿Qué le responderás?#No soporto un segundo más de esta farsa... Te amo solo a ti y estaré siempre contigo. ¡Vámonos de aquí!# Creo que... tienes razón. Lo mejor es que hable con ",
+  "event.abigail.question.part2": " y cancele la boda. Esperemos a mañana.#Abby, es muy tarde y estás muy alterada... lo mejor es que te vayas a casa.#¡¿Cómo puedes pedirme algo así?! En unas horas es mi boda. ¡Jamás podría huir contigo!",
+  "event.abigail.reply_accept": "¡¿De verdad?! ¡Sabía que nuestro destino era estar juntos!^¡¿De verdad?!¡Sabía que nuestro destino era estar juntas! No mires atrás, no pienses en nadie más... ¡Vámonos a comernos el mundo! $4",
+  "event.abigail.reply_cancel": "¡Sí! Es la mejor decisión que hemos tomado nunca. Pero tenemos que irnos ya, antes de que el pueblo se despierte y se vuelva todo un caos. Cuando estemos lejos, ya pensaremos en las explicaciones. ¡Vamos! $1",
+  "event.abigail.reply_late": "¿Que me vaya a casa? ¿De verdad crees que esto es un berrinche o una rabieta...? $1#Entiendo... ya has tomado tu decisión. Espero que seas feliz. Te deseo lo mejor. $2",
+  "event.abigail.reply_reject": "¡Vaya... directo al grano, ¿eh?!... ¿Eso es todo lo que tienes para decir después de lo que hemos vivido juntos?^¡Vaya... directa al grano, ¿eh?!... ¿Eso es todo lo que tienes para decir después de lo que hemos vivido juntas? Qué estúpida fui... Veo que lo nuestro solo fue una fantasía que me inventé yo sola... Adiós. $5",
+
+  // HALEY (ID: 99123491)
+  "event.haley.line1.part1": "¡@! ¡¿Pero en qué estás pensando?!... Lo siento, sé que es una locura entrar así a tu casa a estas horas... y mucho menos la noche antes de tu boda con ",
+  "event.haley.line1.part2": " $2. ¡Pero si no venía ahora mismo a decírtelo, sentía que me iba a volver loca en mi habitación!",
+  "event.haley.line2": "Llevo horas dando vueltas en la cama, mirando mis vestidos, nuestras fotos... y pensando en ti. Pensando en que mañana vas a estar en el altar con otra persona y... ¡simplemente no lo acepto! No puedes hacerme esto. Sé que entre nosotros hay algo real, una chispa que jamás vas a tener con nadie más en este aburrido pueblo^No puedes hacerme esto. Sé que entre nosotras hay algo real, una chispa que jamás vas a tener con nadie más en este aburrido pueblo. $4",
+  "event.haley.line3": "No te conformes con una vida aburrida y por compromiso. Deja tus cosas, olvídate de la maldita boda... y huye conmigo esta noche. Podemos irnos a la ciudad, a la playa, a donde sea... pero juntos^Podemos irnos a la ciudad, a la playa, a donde sea... pero juntas. Te lo ruego, no te cases mañana. $4",
+  "event.haley.question.part1": "¿Qué le responderás?#Tienes razón, Haley. Esta boda no tiene sentido si no es contigo. ¡Vámonos de aquí ahora mismo!#Te amo, Haley. Es a ti a quien quiero. Esperemos a mañana, hablaré con ",
+  "event.haley.question.part2": " de frente y cancelaré la boda formalmente.#Haley... has estado demasiado tiempo con tus ideas y obsesionada con las fotos. Estás confundida, lo mejor es que vuelvas a casa y descanses.#¡¿Pero qué te pasa?! ¡No puedo creer que vengas a mi casa a hacerme un berrinche y a intentar arruinarme la noche antes de mi boda! ¡Vete ya, jamás huiría contigo!",
+  "event.haley.reply_accept.part1": "¿¡De verdad!? ¡Sabía que no ibas a cometer la estupidez de casarte con ",
+  "event.haley.reply_accept.part2": "! Dios, por un momento pensé que te perdería... No empaques ropa vieja de granja, compraremos cosas nuevas en el camino. ¡Vámonos antes de que alguien nos vea! $4",
+  "event.haley.reply_cancel.part1": "Me hace muy feliz oír eso... Pero no, estás loco si crees que podemos esperar a mañana^Pero no, estás loca si crees que podemos esperar a mañana. Si te quedas, ",
+  "event.haley.reply_cancel.part2": " va a armar un escándalo, el pueblo entero se va a meter a opinar y terminarás casándote por pura presión social. Si no nos vamos ya, en secreto, va a ser demasiado tarde. Tenemos que irnos ahora. ¡Vamos! $1",
+  "event.haley.reply_late": "¿De verdad crees que esto es solo un capricho superficial de los míos? Qué idiota fui al abrirme contigo. Entiendo... ya tomaste tu decisión. Pensé que de verdad habías visto más allá de mí y que compartíamos algo único... pero veo que prefieres la vida monótona de la granja con alguien que combine mejor con tu rutina. Que tengas una boda perfecta. Adiós. $2",
+  "event.haley.reply_reject": "¿Un berrinche...? ¡Eres un ser horrible! Qué manera tan asquerosa de jugar con mis sentimientos y hacerme quedar como una tonta. O sea que todo lo que pasamos solo fue una distracción barata antes de tener tu boda perfecta de revista, ¿verdad? No te preocupes, no volverás a ver mi cara. Quédate en tu estúpido pueblo. ¡Adiós! $5",
+
+  // LEAH (ID: 99123501)
+  "event.leah.line1.part1": "@... lo siento. Sé que no tengo ningún derecho a aparecer en tu casa de esta manera, rompiendo tu paz a estas horas... y menos la noche antes de tu boda con ",
+  "event.leah.line1.part2": ". $2. Pero estaba en mi cabaña, intentando crear algo, y cada línea, cada forma que hacía... solo me recordaba tu rostro. Sentí que si no venía a decírtelo ahora mismo, me arrepentiría el resto de mis días.",
+  "event.leah.line2": "Llevo un tiempo caminando por el bosque, respirando el aire frío y pensando en nosotros. En cómo cambió mi vida desde que llegaste a la granja y no puedo aceptar que mañana te cases. Sé que entre nosotros hay una conexión real, algo puro y libre que no se puede forzar ni replicar con nadie más. $4",
+  "event.leah.line3": "No puedo dejar que te encierres en una vida estructurada y predecible solo porque es lo que se espera de ti. Te lo ruego, no te cases mañana… Deja las llaves, toma tu mochila y huye conmigo esta noche. Podemos irnos a cualquier lugar donde podamos ser libres y crear nuestro propio camino. $4",
+  "event.leah.question.part1": "¿Qué le responderás?#Tienes razón, Leah. Esta boda es solo una farsa... lo único que quiero es un futuro contigo. ¡Vámonos de aquí!#Te amo, Leah. Eres tú a quien quiero. Esperemos a mañana, hablaré con ",
+  "event.leah.question.part2": " con calma y cancelaré la boda como se debe.#Leah, te aprecio mucho pero siento que ves una obra maestra en el sitio equivocado. Estás confundida, lo mejor es que vuelvas a casa a descansar.#¡¿Pero qué te pasa?! ¡¿Cómo te atreves a venir a mi casa a pedirme esto la noche antes de mi boda?! ¡Vete de aquí, jamás huiría contigo!",
+  "event.leah.reply_accept": "¿De verdad...? Sabía que tu corazón no pertenecía a esa farsa. No miremos atrás, la noche es perfecta para comenzar un lienzo en blanco. ¡Nuestra mayor aventura empieza ahora mismo! Vámonos. $4",
+  "event.leah.reply_cancel.part1": "Me hace tan feliz oír que me amas... Pero no, ",
+  "event.leah.reply_cancel.part2": " no lo entenderá, y el pueblo entero intentará interponerse y convencerte de lo contrario mañana. Si esperamos al amanecer, nos atraparán en su red de compromisos y será demasiado tarde. Tenemos que irnos ahora, bajo las estrellas, antes de que el sol exponga nuestro secreto. ¡Vamos! $1",
+  "event.leah.reply_late": "¿Confundida...? ¿De verdad crees que mis sentimientos por ti son solo el resultado de un delirio artístico...? Entiendo... ya has tomado tu decisión. Pensé que compartíamos una visión del mundo, algo salvaje y auténtico... pero veo que prefieres la comodidad de una vida moldeada por la granja y las expectativas de los demás. Que tengas una linda boda. Adiós. $2",
+  "event.leah.reply_reject": "¿Jamás...? Qué cruel... y qué estúpida fui. Pasé por esto una vez antes y juré que no dejaría que nadie volviera a jugar con mi corazón. Veo que para ti solo fui una musa temporal antes de sentar cabeza con tu pareja perfecta. Quédate con tu hermosa e hipócrita boda. Adiós. $5",
+
+
+
+  // ---COMENTARIOS NPCS (DÍA 1 A 7 TRAS LA FUGA) ---
+  // ABIGAIL
+  "gossip.abigail.day1.part1": "Vaya, vaya... así que al final te fugaste con",
+  "gossip.abigail.day1.part2": " ...$6# Ojalá yo tuviera el valor para escapar así de todo esto e ir en búsqueda de una aventura, como vosotros. $2",
+  "gossip.abigail.day5.part1": "Ya casi nadie habla de lo que pasó. Qué aburrimiento...$2# Aunque supongo que es lo mejor para ti, jeje $1# Oye, ¿",
+  "gossip.abigail.day5.part2": " y tú tenéis planes de explorar las minas algún día? Avisadme si vais. $0",
+
+  // ALEX
+  "gossip.alex.day1.part1": "¿De verdad plantaste a alguien en el altar para huir con ",
+  "gossip.alex.day1.part2": "? $9# No sé si tienes agallas o si estás perdiendo la cabeza... $7# En fin, espero que al menos haya valido la pena armar semejante circo. $9",
+  "gossip.alex.day3.part1": "Al menos ya se habla de otra cosa que no sea la boda cancelada. $2# ¿Vas a volver a entrenar o te vas a quedar en casa todo el día con ",
+  "gossip.alex.day3.part2": "? ¡Hay que moverse! $1",
+
+  // CAROLINE
+  "gossip.caroline.day1.part1": "¡Ay, Yoba! Todo el pueblo estaba en la plaza esperando. Nos dejasteis a todos con la boca abierta… Pobre",
+  "gossip.caroline.day1.part2": ". $2",
+  "gossip.caroline.day3.part1": "La plaza ya vuelve a estar tranquila, pero la tensión aún se siente en el aire. $2# Supongo que el tiempo lo cura todo, solo dale espacio a ",
+  "gossip.caroline.day3.part2": ". $0",
+
+  // CLINT
+  "gossip.clint.day1.part1": "Escuché lo de tu fuga con ",
+  "gossip.clint.day1.part2": ". $0# Supongo que algunos tienen la suerte de que alguien luche por ellos de esa manera... $2# Yo... bueno, da igual. Volveré al trabajo. $2",
+  "gossip.clint.day5": "Los materiales están listos... $1# Supongo que la vida sigue igual para el resto de nosotros, aunque la tuya haya dado un giro de ciento ochenta grados. $0",
+
+  // DEMETRIUS
+  "gossip.demetrius.day1": "La dinámica social de este pueblo nunca deja de sorprenderme... $5 #Huir a Ciudad Zuzu a mitad de la noche para casarte es, estadísticamente, muy inusual. $3",
+  "gossip.demetrius.day6": "He analizado los patrones de conversación de los aldeanos esta semana. $0# El interés por tu evento de fuga ha disminuido en un 85%. Estadísticamente, ya ha dejado de ser una anomalía social relevante, para tu fortuna. $1",
+
+  // ELLIOTT
+  "gossip.elliott.day1.part1": "He oído los rumores sobre tu huida con ",
+  "gossip.elliott.day1.part2": "...$0# Es una historia digna de una novela de romance trágico, desde luego. $2",
+  "gossip.elliott.day4": "El remolino del escándalo empieza a perder su fuerza... $0# El pueblo retoma su ritmo monótono, aunque el eco de tu romántica huida resonará en mis escritos un tiempo más. $1",
+
+  // EMILY
+  "gossip.emily.day1.part1": "¡Las energías en el pueblo están completamente revolucionadas! $6# Huir con ",
+  "gossip.emily.day1.part2": " bajo la luz de la luna fue un acto de pura pasión. $0# ¡Espero que vuestros caminos estén llenos de luz cósmica! $1",
+
+  // EVELYN
+  "gossip.evelyn.day1.part1": "Oh, cariño... el amor joven es tan impetuoso. Espero que ",
+  "gossip.evelyn.day1.part2": " no esté sufriendo demasiado con todo esto. $2",
+
+  // GEORGE
+  "gossip.george.day1": "¡Menuda falta de respeto! Todo el pueblo perdiendo el tiempo en la plaza para nada... $3# En mis tiempos, uno se casaba como Yoba manda y se dejaba de tantas tonterías modernas. $0# ¡Bah! $3",
+  "gossip.george.day3": "¡Bah! ¿Todavía siguen con el temita de la fuga? $3# A vuestra edad la gente tiene demasiada energía para tonterías. ¡Trae un poco de madera para el fuego y déjate de dramas, anda!. $3",
+
+  // GUS
+  "gossip.gus.day1.part1": "¡Vaya, qué sorpresa lo de tu huida con ",
+  "gossip.gus.day1.part2": "! $0# En el Saloon no se habla de otra cosa. $1# Bueno, mientras seáis felices, eso es lo que cuenta. ¡Pásate luego por algo de cenar! $0",
+
+  // HALEY
+  "gossip.haley.day1.part1": "No me puedo creer que te hayas fugado con ",
+  "gossip.haley.day1.part2": " a mitad de la noche. ¡Qué fuerte! $7# O sea, dejar a ",
+  "gossip.haley.day1.part3": " en el altar fue súper cruel... $2# Aunque... supongo que es un poco emocionante. Como una película. $6",
+  "gossip.haley.day2": "Mi hermana sigue diciendo que fue un acto de 'liberación cósmica' o no sé qué... $7# Para mí que simplemente no querías pagar el banquete. Qué locura. $11",
+
+  // HARVEY
+  "gossip.harvey.day1.part1": "¡Cielos, me alegro de que estéis bien! Estaba preocupado por si os había pasado algo en la carretera. $8# Fugarse con ",
+  "gossip.harvey.day1.part2": " de esa manera debió de ser muy estresante para tu ritmo cardíaco... $2# Por favor, tened más cuidado y no volvaís a iros sin avisar a nadie. $0",
+
+  // JAS
+  "gossip.jas.day1.part1": "@, ¿Por qué al final no hubo boda...? Estuvimos esperando un rato en la plaza junto con ",
+  "gossip.jas.day1.part2": ". $2# La tía Marnie me dijo que ",
+  "gossip.jas.day1.part3": " vino a buscarte en secreto y os fuisteis corriendo... $3# ¿Fue un juego de las escondidas? $2",
+
+  // JODI
+  "gossip.jodi.day1.part1": "¡Cielos! Todo el pueblo estaba esperando... $2#Escaparte con ",
+  "gossip.jodi.day1.part2": " a Ciudad Zuzu a mitad de la noche para casarte a escondidas... $2# Qué escandaloso. $4",
+  "gossip.jodi.day4": "Bueno, al menos la ropa de gala ya está limpia y guardada en el armario. $0# Qué alivio que las aguas se estén calmando. Los escándalos me agotan el doble. $2",
+
+  // LEAH
+  "gossip.leah.day1.part1": "¡Me quedé de piedra cuando nos enteramos! $6# Romper con las convenciones sociales e irte con ",
+  "gossip.leah.day1.part2": " de esa forma... es un acto muy valiente. $0# La vida es demasiado corta para vivir el sueño de alguien más. ¡Os deseo lo mejor! $1",
+  "gossip.leah.day6": "El bosque está precioso hoy, @. $1# Me alegra ver que el ambiente en el pueblo ha vuelto a la normalidad. La verdadera felicidad se construye en el día a día, lejos del ruido. $0",
+
+  // LEWIS
+  "gossip.lewis.day1.part1": "Como alcalde, organizar una boda conlleva un esfuerzo y muchos gastos públicos... $3# Que te hayas fugado con ",
+  "gossip.lewis.day1.part2": " es una falta de respeto para mí y para el pueblo, en especial para ",
+  "gossip.lewis.day1.part3": ". $4# No se que opinaría tu abuelo de esto... $2",
+  "gossip.lewis.day2": "Aún sigo recibiendo quejas por lo del altar... $3# Espero que al menos limpies el desastre de relaciones públicas que has dejado en este pueblo, @. $4",
+  "gossip.lewis.day7.part1": "Espero que la vida en la granja marche bien con ",
+  "gossip.lewis.day7.part2": ", @. $0# Los costes de la plaza ya han sido archivados. Centrémonos en el futuro del pueblo. $1",
+
+  // LINUS
+  "gossip.linus.day1.part1": "Escuché los rumores de tu partida con ",
+  "gossip.linus.day1.part2": ". $3# Las leyes y bodas del pueblo son jaulas para algunos espíritus. $1# Si tu corazón te pedía correr libre hacia otra parte, hiciste bien en escuchar de verdad tu instinto. $0",
+
+  // MARNIE
+  "gossip.marnie.day1.part1": "Ay, mi alma... Menudo drama en el altar. $2# Aunque debo admitir que dejarlo todo atrás por ",
+  "gossip.marnie.day1.part2": " ha sido muy romántico... como en mis novelas. $1",
+  "gossip.marnie.day2.part1": "Me crucé con ",
+  "gossip.marnie.day2.part2": " hace un rato... $2# Se le ve el corazón roto, pobre... Asegúrate de hablar tranquilamente sobre todo esto cuando las cosas se calmen, @. $3",
+
+  // MARU
+  "gossip.maru.day1.part1": "¡Vaya lío técnico se armó en la plaza! Nadie entendía nada. $9# Aunque pensándolo bien, huir con ",
+  "gossip.maru.day1.part2": " a Ciudad Zuzu suena a toda una aventura. $6# ¡Solo espero que estéis bien y no hayáis roto ningún corazón de forma permanente! $7",
+
+  // PAM
+  "gossip.pam.day1.part1": "Oí que te fugaste a Ciudad Zuzu con ",
+  "gossip.pam.day1.part2": " $4# Menudo drama os traéis en la granja. $1",
+  "gossip.pam.day4": "Vaya semanita de chismes en el Saloon, la gente ya no sabe qué inventar de vuestro viaje a Ciudad Zuzu. $4# En fin, ponme otra cerveza, Gus... $1",
+
+  // PENNY
+  "gossip.penny.day1.part1": "Oh... no sé muy bien qué decir. Todo el pueblo estaba muy emocionado con la ceremonia. $2# Fugarse con ",
+  "gossip.penny.day1.part2": " así debió requerir muchos sentimientos acumulados... $2# Solo espero que",
+  "gossip.penny.day1.part3": " se encuentre bien... $3",
+  "gossip.penny.day3": "He intentado mantener a los niños distraídos con las clases para que no pregunten más por la boda ¡ y el pastel!... $1# En fin, espero de corazón que estéis encontrando paz en la granja tras todo el revuelo. $5",
+
+  // PIERRE
+  "gossip.pierre.day1.part1": "¡Qué desastre! Caroline y yo ya teníamos preparado un regalo y todo... $2# Que te hayas fugado con ",
+  "gossip.pierre.day1.part2": " ha dejado al pueblo en un shock absoluto. $4# Espero que al menos recuerdes pasar por la tienda a comprar semillas para la granja.... $4",
+  "gossip.pierre.day2.part1": "Bueno... lo hecho, hecho está. Solo espero que tú y ",
+  "gossip.pierre.day2.part2": " vengáis a comprar los suministros para vuestro nuevo hogar aquí. $0# El negocio no puede detenerse por un drama amoroso. $1",
+
+  // ROBIN
+  "gossip.robin.day1.part1": "¡Menudo lío se ha montado! $1#Bueno... al menos espero que tú y ",
+  "gossip.robin.day1.part2": " seáis felices en la granja. $4",
+  "gossip.robin.day5.part1": "¡Hola, @! He estado pensando en planos para mejorar la casa de la granja ahora que sois dos. $0# Si necesitas espacio para ",
+  "gossip.robin.day5.part2": ", ya sabes dónde encontrarme. $1",
+
+  // SAM
+  "gossip.sam.day1.part1": "¡Hala! ¿Es verdad que escapaste a Ciudad Zuzu con ",
+  "gossip.sam.day1.part2": "? Qué fuerte. $8",
+  "gossip.sam.day2": "¡Tío, Sebastian y yo estuvimos hablando de tu fuga toda la noche! $1# Parece sacado de una película de acción. ¿Hubo persecución o algo? $8",
+
+  // SANDY
+  "gossip.sandy.day1.part1": "¡@! ¡¿Emily me dijo que te fugaste con ",
+  "gossip.sandy.day1.part2": " justo antes de la boda?! $0# ¡Ay, Yoba, ojalá hubiera estado en Pelican Town para ver la cara de todos en la plaza! $0# ¡Eso sí que es amor del bueno, cariño! ¡Qué romántico! $1",
+  // SEBASTIAN
+
+  "gossip.sebastian.day1.part1": "Je... así que mandaste la boda al demonio y escapaste con ",
+  "gossip.sebastian.day1.part2": "... $0# No te voy a mentir, dejar a todo el pueblo plantado en la plaza fue bastante increíble de ver. $0# Tienes agallas. $1",
+
+  // SHANE
+  "gossip.shane.day1.part1": "Menudo drama montaste con ",
+  "gossip.shane.day1.part2": ". $3# Todo el pueblo en la plaza con cara de idiotas esperando a que aparecieras... $0# En fin, al menos tuviste el valor de hacer lo que realmente querías. Yo me hubiera tomado una cerveza y habría seguido adelante. $2",
+  "gossip.shane.day4": "La gente en este pueblo se ahoga en un vaso de agua. $2# Te fuiste con quien querías, ya está. No sé por qué le dan tantas vueltas. $5",
+
+  // VINCENT
+  "gossip.vincent.day1.part1": "¡Oye @! ¿Por qué no hubo pastel de bodas? $2# ¡Mamá me hizo ponerme ropa incómoda para nada! $2# Dice que te fuiste a Ciudad Zuzu con ",
+  "gossip.vincent.day1.part2": "... ¿Me has traído un juguete de allí? $3",
+  "gossip.vincent.day6": "¡@! El tío de la tienda me dijo que ya no habrá fiesta... $2# Bueno, da igual. ¡Mira el bicho que encontré ayer en el río! $1",
+
+  // WILLY
+  "gossip.willy.day1": "Por las barbas de Yoba... he presenciado tormentas fuertes en este pueblo, pero el revuelo de tu boda las supera a todas. $3",
+  "gossip.willy.day7": "El mar siempre se calma después de la peor de las tormentas, chaval^El mar siempre se calma después de la peor de las tormentas, chavala. $3# Las aguas volvieron a su cauce. ¿Qué tal si dejas el drama en tierra y vienes a pescar un rato? $1",
+
+  // WIZARD
+  "gossip.wizard.day1": "Los astros presagiaban un cambio brusco en tu destino. La magia del amor es caótica y caprichosa, joven. $0",
+  "gossip.wizard.day7": "El viejo destino ha sido reescrito por completo. Los hilos del cosmos se han tensado de nuevo en una posición firme. $0# No mires atrás, granjero^No mires atrás, granjera. Tu sendero actual es el correcto. $0",
+
+
+  // ---REACCIONES EX-PROMETIDOS/AS ---
+  "stoodup.part1": "No me hables. Me dejaste en ridículo delante de todo el pueblo... $5#Vete con ",
+  "stoodup.part2": ", fue por eso por lo que me dejaste en el altar, ¿no?. No quiero verte más. $2",
+  "stoodup.gift_reject": "No quiero nada de ti. Guarda tus regalos para ",
+  "stoodup.gift_reject_suffix": ". $5",
+  "stoodup.flower_dance_reject": "No pienso bailar contigo después de lo que hiciste. Búscate a alguien más. $5",
+  "stoodup.gift_reject_fallback": "No me hables. No quiero nada de ti.",
+
+
+  // --- CONFIGURACIÓN MENÚ (GMCM) ---
+  "config.TipoDeCasa.name": "Tipo de Casa",
+  "config.TipoDeCasa.description": "Selecciona el nivel de mejora de tu casa o cabaña para configurar el evento.",
+  "config.TipoDeCasa.values.Farmhouse mejorada 1": "Farmhouse mejorada 1",
+  "config.TipoDeCasa.values.Farmhouse mejorada 2 y 3": "Farmhouse mejorada 2 y 3",
+  "config.DiasDeCotilleo.name": "Días de Cotilleo",
+  "config.DiasDeCotilleo.description": "Define cuántos días dura el cotilleo de los aldeanos sobre la fuga (mínimo 1 día, máximo 7 días).",
+
+
+  // --- RELACIÓN TAB SOCIAL ---
+  "label.exprometida": "Exprometida",
+  "label.exprometido": "Exprometido"
+}

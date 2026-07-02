@@ -1,0 +1,1032 @@
+{
+  "Format": "2.0.0",
+  "ConfigSchema": {
+    "HouseType": {
+      "AllowValues": "Upgraded Farmhouse 1, Upgraded Farmhouse 2 & 3",
+      "Default": "Upgraded Farmhouse 1",
+      "Description": "Select the upgrade level of your house or cabin to configure the event."
+    },
+    "GossipDays": {
+      "Type": "Integer",
+      "Default": 7,
+      "Min": 1,
+      "Max": 7,
+      "Description": "Define how many days the villagers' gossip about the escape lasts."
+    }
+  },
+  "DynamicTokens": [
+    // --- DYNAMIC COORDINATES RESOLUTION BASED ON GMCM CHOICE ---
+    {
+      "Name": "FarmerX",
+      "Value": "9",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 1"
+      }
+    },
+    {
+      "Name": "FarmerY",
+      "Value": "7",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 1"
+      }
+    },
+    {
+      "Name": "NpcX",
+      "Value": "9",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 1"
+      }
+    },
+    {
+      "Name": "NpcY",
+      "Value": "11",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 1"
+      }
+    },
+    {
+      "Name": "PasosIniciales",
+      "Value": "2",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 1"
+      }
+    },
+    {
+      "Name": "PasosAcercarse",
+      "Value": "1",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 1"
+      }
+    },
+    {
+      "Name": "PasosSalida",
+      "Value": "3",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 1"
+      }
+    },
+    {
+      "Name": "FarmerX",
+      "Value": "27",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 2 & 3"
+      }
+    },
+    {
+      "Name": "FarmerY",
+      "Value": "25",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 2 & 3"
+      }
+    },
+    {
+      "Name": "NpcX",
+      "Value": "27",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 2 & 3"
+      }
+    },
+    {
+      "Name": "NpcY",
+      "Value": "30",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 2 & 3"
+      }
+    },
+    {
+      "Name": "PasosIniciales",
+      "Value": "3",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 2 & 3"
+      }
+    },
+    {
+      "Name": "PasosAcercarse",
+      "Value": "1",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 2 & 3"
+      }
+    },
+    {
+      "Name": "PasosSalida",
+      "Value": "4",
+      "When": {
+        "HouseType": "Upgraded Farmhouse 2 & 3"
+      }
+    },
+    {
+      "Name": "runawayover",
+      "Value": "Elliott",
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott"
+      }
+    },
+    {
+      "Name": "runawayover",
+      "Value": "Abigail",
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Abigail"
+      }
+    },
+    {
+      "Name": "runawayover",
+      "Value": "Sebastian",
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Sebastian"
+      }
+    },
+    {
+      "Name": "runawayover",
+      "Value": "Shane",
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Shane"
+      }
+    },
+    {
+      "Name": "runawayover",
+      "Value": "Haley",
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Haley"
+      }
+    },
+    {
+      "Name": "runawayover",
+      "Value": "Leah",
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Leah"
+      }
+    },
+    {
+      "Name": "ShortDayOfWeek",
+      "Value": "Mon",
+      "When": {
+        "DayOfWeek": "Monday"
+      }
+    },
+    {
+      "Name": "ShortDayOfWeek",
+      "Value": "Tue",
+      "When": {
+        "DayOfWeek": "Tuesday"
+      }
+    },
+    {
+      "Name": "ShortDayOfWeek",
+      "Value": "Wed",
+      "When": {
+        "DayOfWeek": "Wednesday"
+      }
+    },
+    {
+      "Name": "ShortDayOfWeek",
+      "Value": "Thu",
+      "When": {
+        "DayOfWeek": "Thursday"
+      }
+    },
+    {
+      "Name": "ShortDayOfWeek",
+      "Value": "Fri",
+      "When": {
+        "DayOfWeek": "Friday"
+      }
+    },
+    {
+      "Name": "ShortDayOfWeek",
+      "Value": "Sat",
+      "When": {
+        "DayOfWeek": "Saturday"
+      }
+    },
+    {
+      "Name": "ShortDayOfWeek",
+      "Value": "Sun",
+      "When": {
+        "DayOfWeek": "Sunday"
+      }
+    }
+  ],
+  "Changes": [
+    // --- EVENT DIALOGUES ---
+    {
+      "Action": "EditData",
+      "Target": "Data/Events/FarmHouse",
+      "Entries": {
+        // --- BACHELORS ---
+        // ELLIOTT (99123451)
+        "99123451/{{Luyisha.TokenProvider/ConditionElliott}}": "elliottPiano/{{FarmerX}} {{FarmerY}}/Elliott {{NpcX}} {{NpcY}} 0/playMusic elliottPiano/warp farmer {{FarmerX}} {{FarmerY}}/faceDirection farmer 2/playSound doorClose/emote farmer 8/pause 400/move Elliott 0 -{{PasosIniciales}} 0/speak Elliott \"{{i18n:event.elliott.line1}}\"/speak Elliott \"{{i18n:event.elliott.line2.part1}}\"/emote Elliott 28/speak Elliott \"{{i18n:event.elliott.line2.part2}}\"/speak Elliott \"{{i18n:event.elliott.line3.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.elliott.line3.part2}}\"/emote farmer 16/move Elliott 0 -{{PasosAcercarse}} 0/speak Elliott \"{{i18n:event.elliott.line4}}\"/quickQuestion \"{{i18n:event.elliott.question.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.elliott.question.part2}}\" (break) emote Elliott 20\\speak Elliott \"{{i18n:event.elliott.reply_accept}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Elliott{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.elliott}}\"\\mailReceived LuyishaRanAway_Elliott\\end (break) emote Elliott 32\\speak Elliott \"{{i18n:event.elliott.reply_cancel}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Elliott{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.elliott}}\"\\mailReceived LuyishaRanAway_Elliott\\end (break) emote Elliott 40\\speak Elliott \"{{i18n:event.elliott.reply_drunk.part1}}\"\\emote Elliott 28\\speak Elliott \"{{i18n:event.elliott.reply_drunk.part2}}\"\\emote farmer 60\\move Elliott 0 {{PasosSalida}} 2\\playSound doorClose\\warp Elliott 0 0\\friendship Elliott -375\\mailReceived LuyishaOptionThree_Elliott\\end (break) emote Elliott 12\\speak Elliott \"{{i18n:event.elliott.reply_reject}}\"\\emote farmer 60\\move Elliott 0 {{PasosSalida}} 2\\playSound doorClose\\warp Elliott 0 0\\friendship Elliott -750\\mailReceived LuyishaOptionReject_Elliott\\end",
+        // SEBASTIAN (99123471)
+        "99123471/{{Luyisha.TokenProvider/ConditionSebastian}}": "echos/{{FarmerX}} {{FarmerY}}/Sebastian {{NpcX}} {{NpcY}} 0/playMusic echos/warp farmer {{FarmerX}} {{FarmerY}}/faceDirection farmer 2/playSound doorClose/emote farmer 8/pause 400/move Sebastian 0 -{{PasosIniciales}} 0/speak Sebastian \"{{i18n:event.sebastian.line1.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.sebastian.line1.part2}}\"/emote Sebastian 28/speak Sebastian \"{{i18n:event.sebastian.line2}}\"/move Sebastian 0 -{{PasosAcercarse}} 0/emote farmer 16/speak Sebastian \"{{i18n:event.sebastian.line3}}\"/quickQuestion \"{{i18n:event.sebastian.question.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.sebastian.question.part2}}\" (break) emote Sebastian 20\\speak Sebastian \"{{i18n:event.sebastian.reply_accept}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Sebastian{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.abigail}}\"\\mailReceived LuyishaRanAway_Sebastian\\end (break) emote Sebastian 32\\speak Sebastian \"{{i18n:event.sebastian.reply_cancel.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.sebastian.reply_cancel.part2}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Sebastian{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.abigail}}\"\\mailReceived LuyishaRanAway_Sebastian\\end (break) emote Sebastian 12\\speak Sebastian \"{{i18n:event.sebastian.reply_late}}\"\\emote farmer 60\\move Sebastian 0 {{PasosSalida}} 2\\playSound doorClose\\warp Sebastian 0 0\\friendship Sebastian -375\\mailReceived LuyishaOptionThree_Sebastian\\end (break) emote Sebastian 12\\speak Sebastian \"{{i18n:event.sebastian.reply_reject}}\"\\emote farmer 60\\move Sebastian 0 {{PasosSalida}} 2\\playSound doorClose\\warp Sebastian 0 0\\friendship Sebastian -750\\mailReceived LuyishaOptionReject_Sebastian\\end",
+        // SHANE (99123481)
+        "99123481/{{Luyisha.TokenProvider/ConditionShane}}": "shaneTheme/{{FarmerX}} {{FarmerY}}/Shane {{NpcX}} {{NpcY}} 0/playMusic shaneTheme/warp farmer {{FarmerX}} {{FarmerY}}/faceDirection farmer 2/playSound doorClose/emote farmer 8/pause 400/move Shane 0 -{{PasosIniciales}} 0/speak Shane \"{{i18n:event.shane.line1.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.shane.line1.part2}}\"/emote Shane 28/speak Shane \"{{i18n:event.shane.line2}}\"/move Shane 0 -{{PasosAcercarse}} 0/emote farmer 16/speak Shane \"{{i18n:event.shane.line3}}\"/quickQuestion \"{{i18n:event.shane.question.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.shane.question.part2}}\" (break) emote Shane 20\\speak Shane \"{{i18n:event.shane.reply_accept}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Shane{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.abigail}}\"\\mailReceived LuyishaRanAway_Shane\\end (break) emote Shane 32\\speak Shane \"{{i18n:event.shane.reply_cancel.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.shane.reply_cancel.part2}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Shane{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.abigail}}\"\\mailReceived LuyishaRanAway_Shane\\end (break) emote Shane 12\\speak Shane \"{{i18n:event.shane.reply_drunk}}\"\\emote farmer 60\\move Shane 0 {{PasosSalida}} 2\\playSound doorClose\\warp Shane 0 0\\friendship Shane -375\\mailReceived LuyishaOptionThree_Shane\\end (break) emote Shane 12\\speak Shane \"{{i18n:event.shane.reply_reject}}\"\\emote farmer 60\\move Shane 0 {{PasosSalida}} 2\\playSound doorClose\\warp Shane 0 0\\friendship Shane -750\\mailReceived LuyishaOptionReject_Shane\\end",
+        // --- BACHELORETTES ---
+        // ABIGAIL (99123461)
+        "99123461/{{Luyisha.TokenProvider/ConditionAbigail}}": "AbigailFlute/{{FarmerX}} {{FarmerY}}/Abigail {{NpcX}} {{NpcY}} 0/playMusic AbigailFlute/warp farmer {{FarmerX}} {{FarmerY}}/faceDirection farmer 2/playSound doorClose/emote farmer 8/pause 400/move Abigail 0 -{{PasosIniciales}} 0/speak Abigail \"{{i18n:event.abigail.line1}}\"/emote Abigail 28/speak Abigail \"{{i18n:event.abigail.line2}}\"/speak Abigail \"{{i18n:event.abigail.line3.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.abigail.line3.part2}}\"/emote farmer 16/move Abigail 0 -{{PasosAcercarse}} 0/speak Abigail \"{{i18n:event.abigail.line4}}\"/quickQuestion \"{{i18n:event.abigail.question.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.abigail.question.part2}}\" (break) emote Abigail 20\\speak Abigail \"{{i18n:event.abigail.reply_accept}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Abigail{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.abigail}}\"\\mailReceived LuyishaRanAway_Abigail\\end (break) emote Abigail 32\\speak Abigail \"{{i18n:event.abigail.reply_cancel.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.abigail.reply_cancel.part2}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Abigail{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.abigail}}\"\\mailReceived LuyishaRanAway_Abigail\\end (break) emote Abigail 12\\speak Abigail \"{{i18n:event.abigail.reply_late}}\"\\emote farmer 60\\move Abigail 0 {{PasosSalida}} 2\\playSound doorClose\\warp Abigail 0 0\\friendship Abigail -375\\mailReceived LuyishaOptionThree_Abigail\\end (break) emote Abigail 40\\speak Abigail \"{{i18n:event.abigail.reply_reject}}\"\\emote farmer 60\\move Abigail 0 {{PasosSalida}} 2\\playSound doorClose\\warp Abigail 0 0\\friendship Abigail -750\\mailReceived LuyishaOptionReject_Abigail\\end",
+        // HALEY (99123491)
+        "99123491/{{Luyisha.TokenProvider/ConditionHaley}}": "crystalbells/{{FarmerX}} {{FarmerY}}/Haley {{NpcX}} {{NpcY}} 0/playMusic crystalbells/warp farmer {{FarmerX}} {{FarmerY}}/faceDirection farmer 2/playSound doorClose/emote farmer 8/pause 400/move Haley 0 -{{PasosIniciales}} 0/speak Haley \"{{i18n:event.haley.line1.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.haley.line1.part2}}\"/emote Haley 28/speak Haley \"{{i18n:event.haley.line2}}\"/move Haley 0 -{{PasosAcercarse}} 0/emote farmer 16/speak Haley \"{{i18n:event.haley.line3}}\"/quickQuestion \"{{i18n:event.haley.question.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.haley.question.part2}}\" (break) emote Haley 20\\speak Haley \"{{i18n:event.haley.reply_accept.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.haley.reply_accept.part2}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Haley{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.abigail}}\"\\mailReceived LuyishaRanAway_Haley\\end (break) emote Haley 32\\speak Haley \"{{i18n:event.haley.reply_cancel.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.haley.reply_cancel.part2}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Haley{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.abigail}}\"\\mailReceived LuyishaRanAway_Haley\\end (break) emote Haley 12\\speak Haley \"{{i18n:event.haley.reply_late}}\"\\emote farmer 60\\move Haley 0 {{PasosSalida}} 2\\playSound doorClose\\warp Haley 0 0\\friendship Haley -375\\mailReceived LuyishaOptionThree_Haley\\end (break) emote Haley 12\\speak Haley \"{{i18n:event.haley.reply_reject}}\"\\emote farmer 60\\move Haley 0 {{PasosSalida}} 2\\playSound doorClose\\warp Haley 0 0\\friendship Haley -750\\mailReceived LuyishaOptionReject_Haley\\end",
+        // LEAH (99123501)
+        "99123501/{{Luyisha.TokenProvider/ConditionLeah}}": "sadpiano/{{FarmerX}} {{FarmerY}}/Leah {{NpcX}} {{NpcY}} 0/playMusic sadpiano/warp farmer {{FarmerX}} {{FarmerY}}/faceDirection farmer 2/playSound doorClose/emote farmer 8/pause 400/move Leah 0 -{{PasosIniciales}} 0/speak Leah \"{{i18n:event.leah.line1.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.leah.line1.part2}}\"/emote Leah 28/speak Leah \"{{i18n:event.leah.line2}}\"/move Leah 0 -{{PasosAcercarse}} 0/emote farmer 16/speak Leah \"{{i18n:event.leah.line3}}\"/quickQuestion \"{{i18n:event.leah.question.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.leah.question.part2}}\" (break) emote Leah 20\\speak Leah \"{{i18n:event.leah.reply_accept}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Leah{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.abigail}}\"\\mailReceived LuyishaRanAway_Leah\\end (break) emote Leah 32\\speak Leah \"{{i18n:event.leah.reply_cancel.part1}}{{Luyisha.TokenProvider/TopRomanceNPC}}{{i18n:event.leah.reply_cancel.part2}}\"\\fade\\viewport -1000 -1000\\message \"{{i18n:event.narrator.line1.part1}}Leah{{i18n:event.narrator.line1.part2}}\"\\message \"{{i18n:event.narrator.line2}}\"\\message \"{{i18n:event.narrator.line3}}\"\\message \"{{i18n:event.narrator.line4.abigail}}\"\\mailReceived LuyishaRanAway_Leah\\end (break) emote Leah 12\\speak Leah \"{{i18n:event.leah.reply_late}}\"\\emote farmer 60\\move Leah 0 {{PasosSalida}} 2\\playSound doorClose\\warp Leah 0 0\\friendship Leah -375\\mailReceived LuyishaOptionThree_Leah\\end (break) emote Leah 12\\speak Leah \"{{i18n:event.leah.reply_reject}}\"\\emote farmer 60\\move Leah 0 {{PasosSalida}} 2\\playSound doorClose\\warp Leah 0 0\\friendship Leah -750\\mailReceived LuyishaOptionReject_Leah\\end"
+      }
+    },
+    // --- COMMON DIALOGUES ---
+    // ABIGAIL
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Abigail",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.abigail.day1.part1}}{{runawayover}}{{i18n:gossip.abigail.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Abigail": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Abigail",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.abigail.day5.part1}}{{runawayover}}{{i18n:gossip.abigail.day5.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "5",
+        "HasFlag |contains=PlantoA_Abigail": false
+      }
+    },
+    // ALEX
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Alex",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.alex.day1.part1}}{{runawayover}}{{i18n:gossip.alex.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Alex": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Alex",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.alex.day3.part1}}{{runawayover}}{{i18n:gossip.alex.day3.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "3",
+        "HasFlag |contains=PlantoA_Alex": false
+      }
+    },
+    // CAROLINE
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Caroline",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.caroline.day1.part1}}{{Luyisha.TokenProvider/StoodUpNPC}}{{i18n:gossip.caroline.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Caroline",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.caroline.day3.part1}}{{Luyisha.TokenProvider/StoodUpNPC}}{{i18n:gossip.caroline.day3.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "3"
+      }
+    },
+    // CLINT
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Clint",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.clint.day1.part1}}{{runawayover}}{{i18n:gossip.clint.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Clint",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.clint.day5}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "5"
+      }
+    },
+    // DEMETRIUS
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Demetrius",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.demetrius.day1}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Demetrius",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.demetrius.day6}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "6"
+      }
+    },
+    // ELLIOTT
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Elliott",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.elliott.day1.part1}}{{runawayover}}{{i18n:gossip.elliott.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Elliott": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Elliott",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.elliott.day4}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "4",
+        "HasFlag |contains=PlantoA_Elliott": false
+      }
+    },
+    // EMILY
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Emily",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.emily.day1.part1}}{{runawayover}}{{i18n:gossip.emily.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Emily": false
+      }
+    },
+    // EVELYN
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Evelyn",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.evelyn.day1.part1}}{{Luyisha.TokenProvider/StoodUpNPC}}{{i18n:gossip.evelyn.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    // GEORGE
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/George",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.george.day1}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/George",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.george.day3}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "3"
+      }
+    },
+    // GUS
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Gus",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.gus.day1.part1}}{{runawayover}}{{i18n:gossip.gus.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    // HALEY
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Haley",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.haley.day1.part1}}{{runawayover}}{{i18n:gossip.haley.day1.part2}}{{Luyisha.TokenProvider/StoodUpNPC}}{{i18n:gossip.haley.day1.part3}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Haley": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Haley",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.haley.day2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "2",
+        "HasFlag |contains=PlantoA_Haley": false
+      }
+    },
+    // HARVEY
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Harvey",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.harvey.day1.part1}}{{runawayover}}{{i18n:gossip.harvey.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Harvey": false
+      }
+    },
+    // JAS
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Jas",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.jas.day1.part1}}{{Luyisha.TokenProvider/StoodUpNPC}}{{i18n:gossip.jas.day1.part2}}{{runawayover}}{{i18n:gossip.jas.day1.part3}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    // JODI
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Jodi",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.jodi.day1.part1}}{{runawayover}}{{i18n:gossip.jodi.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Jodi",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.jodi.day4}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "4"
+      }
+    },
+    // LEAH
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Leah",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.leah.day1.part1}}{{runawayover}}{{i18n:gossip.leah.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Leah": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Leah",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.leah.day6}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley",
+        "Luyisha.TokenProvider/DaysSinceEscape": "6",
+        "HasFlag |contains=PlantoA_Leah": false
+      }
+    },
+    // LEWIS
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Lewis",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.lewis.day1.part1}}{{runawayover}}{{i18n:gossip.lewis.day1.part2}}{{Luyisha.TokenProvider/StoodUpNPC}}{{i18n:gossip.lewis.day1.part3}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Lewis",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.lewis.day2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "2"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Lewis",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.lewis.day7.part1}}{{runawayover}}{{i18n:gossip.lewis.day7.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "7"
+      }
+    },
+    // LINUS
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Linus",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.linus.day1.part1}}{{runawayover}}{{i18n:gossip.linus.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    // MARNIE
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Marnie",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.marnie.day1.part1}}{{runawayover}}{{i18n:gossip.marnie.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Marnie",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.marnie.day2.part1}}{{Luyisha.TokenProvider/StoodUpNPC}}{{i18n:gossip.marnie.day2.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "2"
+      }
+    },
+    // MARU
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Maru",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.maru.day1.part1}}{{runawayover}}{{i18n:gossip.maru.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Maru": false
+      }
+    },
+    // PAM
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Pam",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.pam.day1.part1}}{{runawayover}}{{i18n:gossip.pam.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Pam",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.pam.day4}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "4"
+      }
+    },
+    // PENNY
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Penny",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.penny.day1.part1}}{{runawayover}}{{i18n:gossip.penny.day1.part2}}{{Luyisha.TokenProvider/StoodUpNPC}}{{i18n:gossip.penny.day1.part3}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Penny": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Penny",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.penny.day3}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "3",
+        "HasFlag |contains=PlantoA_Penny": false
+      }
+    },
+    // PIERRE
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Pierre",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.pierre.day1.part1}}{{runawayover}}{{i18n:gossip.pierre.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Pierre",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.pierre.day2.part1}}{{runawayover}}{{i18n:gossip.pierre.day2.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "2"
+      }
+    },
+    // ROBIN
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Robin",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.robin.day1.part1}}{{runawayover}}{{i18n:gossip.robin.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Robin",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.robin.day5.part1}}{{runawayover}}{{i18n:gossip.robin.day5.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "5"
+      }
+    },
+    // SAM
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Sam",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.sam.day1.part1}}{{runawayover}}{{i18n:gossip.sam.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Sam": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Sam",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.sam.day2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "2",
+        "HasFlag |contains=PlantoA_Sam": false
+      }
+    },
+    // SANDY
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Sandy",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.sandy.day1.part1}}{{runawayover}}{{i18n:gossip.sandy.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    // SEBASTIAN
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Sebastian",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.sebastian.day1.part1}}{{runawayover}}{{i18n:gossip.sebastian.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Sebastian": false
+      }
+    },
+    // SHANE
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Shane",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.shane.day1.part1}}{{runawayover}}{{i18n:gossip.shane.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1",
+        "HasFlag |contains=PlantoA_Shane": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Shane",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.shane.day4}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "4",
+        "HasFlag |contains=PlantoA_Shane": false
+      }
+    },
+    // VINCENT
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Vincent",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.vincent.day1.part1}}{{runawayover}}{{i18n:gossip.vincent.day1.part2}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Vincent",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.vincent.day6}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "6"
+      }
+    },
+    // WILLY
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Willy",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.willy.day1}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Willy",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.willy.day7}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "7"
+      }
+    },
+    // WIZARD
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Wizard",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.wizard.day1}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "1"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Wizard",
+      "Entries": {
+        "EscapeGossip_{{runawayover}}": "{{i18n:gossip.wizard.day7}}"
+      },
+      "When": {
+        "HasConversationTopic": "EscapeGossip_Elliott, EscapeGossip_Abigail, EscapeGossip_Sebastian, EscapeGossip_Shane, EscapeGossip_Haley, EscapeGossip_Leah",
+        "Luyisha.TokenProvider/DaysSinceEscape": "7"
+      }
+    },
+    // --- EX-FIANCÉS REACTION ---
+    // ABIGAIL
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Abigail",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Abigail",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // ALEX
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Alex",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Alex",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // ELLIOTT
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Elliott",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Elliott",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // EMILY
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Emily",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Emily",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // HALEY
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Haley",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Haley",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // HARVEY
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Harvey",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Harvey",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // LEAH
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Leah",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Leah",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // MARU
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Maru",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Maru",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // PENNY
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Penny",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Penny",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // SAM
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Sam",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Sam",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // SEBASTIAN
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Sebastian",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Sebastian",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    // SHANE
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Shane",
+      "Entries": {
+        "Divorced": "{{i18n:stoodup.part1}}{{runawayover}}{{i18n:stoodup.part2}}",
+        "GiftReject": "{{i18n:stoodup.gift_reject}}{{runawayover}}{{i18n:stoodup.gift_reject_suffix}}",
+        "Festival_FlowerDance_Reject": "{{i18n:stoodup.flower_dance_reject}}"
+      },
+      "When": {
+        "HasFlag": "PlantoA_Shane",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Strings/StringsFromCSFiles",
+      "Entries": {
+        "NPC.cs.4457": "{{i18n:label.exprometida}}",
+        "NPC.cs.4458": "{{i18n:label.exprometido}}"
+      }
+    }
+  ]
+}

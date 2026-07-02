@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <OutputPath>../</OutputPath>
+    <AssemblyName>TokenProvider</AssemblyName>
+    <RootNamespace>TokenProvider</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="StardewModdingAPI">
+      <HintPath>C:/Program Files (x86)/Steam/steamapps/common/Stardew Valley/StardewModdingAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="Pathoschild.ContentPatcher">
+      <HintPath>C:/Program Files (x86)/Steam/steamapps/common/Stardew Valley/mods/ContentPatcher/ContentPatcher.dll</HintPath>
+    </Reference>
+    <Reference Include="SMAPI.Toolkit.CoreInterfaces">
+      <HintPath>C:/Program Files (x86)/Steam/steamapps/common/Stardew Valley/smapi-internal/SMAPI.Toolkit.CoreInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="StardewValley">
+      <HintPath>C:/Program Files (x86)/Steam/steamapps/common/Stardew Valley/Stardew Valley.dll</HintPath>
+    </Reference>
+    <Reference Include="StardewValley.GameData">
+      <HintPath>C:/Program Files (x86)/Steam/steamapps/common/Stardew Valley/StardewValley.GameData.dll</HintPath>
+    </Reference>
+    <Reference Include="MonoGame.Framework">
+      <HintPath>C:/Program Files (x86)/Steam/steamapps/common/Stardew Valley/MonoGame.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>C:/Program Files (x86)/Steam/steamapps/common/Stardew Valley/smapi-internal/0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="xTile">
+      <HintPath>C:/Program Files (x86)/Steam/steamapps/common/Stardew Valley/xTile.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
