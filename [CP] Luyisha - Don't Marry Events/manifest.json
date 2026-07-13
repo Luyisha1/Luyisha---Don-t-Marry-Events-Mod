@@ -1,10 +1,13 @@
 {
-  "Name": "Don't Marry Events",
+  "Name": "Luyisha- Don\u0027t Marry Events",
   "Author": "Luyisha",
-  "Version": "1.0.0",
+  "Version": "1.1.0",
   "Description": "Adds a dramatic event the night before your wedding where your lovers ask you to run away with them.",
   "UniqueID": "Luyisha.Dont_Marry_Events",
-  "UpdateKeys": [ "Nexus: " ],
+  "UpdateKeys": [
+    "Nexus:48566"
+  ],
+  "AllowAI": true,
   "ContentPackFor": {
     "UniqueID": "Pathoschild.ContentPatcher"
   },
@@ -20,6 +23,11 @@
     {
       "UniqueID": "spacechase0.GenericModConfigMenu",
       "IsRequired": false
+    },
+    {
+      "UniqueID": "mushymato.NPCRelationshipTags",
+      "MinimumVersion": "1.1.0"
     }
-  ]
+  ],
+  "PermitAiUse": true
 }

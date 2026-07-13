@@ -1022,6 +1022,150 @@
     },
     {
       "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Abigail": "{{i18n:label.exprometida}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Abigail",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Alex": "{{i18n:label.exprometido}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Alex",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Elliott": "{{i18n:label.exprometido}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Elliott",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Emily": "{{i18n:label.exprometida}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Emily",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Haley": "{{i18n:label.exprometida}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Haley",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Harvey": "{{i18n:label.exprometido}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Harvey",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Leah": "{{i18n:label.exprometida}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Leah",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Maru": "{{i18n:label.exprometida}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Maru",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Penny": "{{i18n:label.exprometida}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Penny",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Sam": "{{i18n:label.exprometido}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Sam",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Sebastian": "{{i18n:label.exprometido}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Sebastian",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "mushymato.NPCRelationshipTags\\DefaultTags",
+      "Entries": {
+        "Shane": "{{i18n:label.exprometido}}"
+      },
+      "When": {
+        "HasMod": "mushymato.NPCRelationshipTags",
+        "HasFlag": "PlantoA_Shane",
+        "HasSeenEvent |contains=witchMemory": false
+      }
+    },
+    {
+      "Action": "EditData",
       "Target": "Strings/StringsFromCSFiles",
       "Entries": {
         "NPC.cs.4457": "{{i18n:label.exprometida}}",

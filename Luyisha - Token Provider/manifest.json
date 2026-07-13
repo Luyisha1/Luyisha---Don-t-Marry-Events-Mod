@@ -1,16 +1,19 @@
 {
-  "Name": "Token Provider",
+  "Name": "Luyisha - Token Provider",
   "Author": "Luyisha",
-  "Version": "1.0.0",
-  "Description": "Provides the necessary Content Patcher tokens for the 'Don't Marry Events' mod.",
+  "Version": "1.1.0",
+  "Description": "Provides the necessary Content Patcher tokens for the \u0027Don\u0027t Marry Events\u0027 mod.",
   "UniqueID": "Luyisha.TokenProvider",
   "EntryDll": "TokenProvider.dll",
   "MinimumApiVersion": "4.0.0",
-  "UpdateKeys": [ "Nexus:ID_DE_TU_MOD" ],
+  "UpdateKeys": [
+    "Nexus:48566"
+  ],
   "Dependencies": [
     {
       "UniqueID": "Pathoschild.ContentPatcher",
       "MinimumVersion": "1.13.0"
     }
-  ]
+  ],
+  "PermitAiUse": true
 }
