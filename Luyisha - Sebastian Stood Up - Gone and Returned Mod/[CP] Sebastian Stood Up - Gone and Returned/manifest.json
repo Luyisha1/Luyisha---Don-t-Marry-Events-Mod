@@ -1,0 +1,20 @@
+{
+  "Name": "Luyisha - Sebastian Stood Up - Gone and Returned",
+  "Author": "Luyisha",
+  "Version": "1.0.0",
+  "Description": "Content pack that applies schedule, map, and sprite updates for Sebastian's departure and return.",
+  "UniqueID": "Luyisha.SebastianStoodUp.CP",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "Pathoschild.ContentPatcher",
+      "MinimumVersion": "2.0.0"
+    },
+    {
+      "UniqueID": "Luyisha.SebastianStoodUpHelper",
+      "MinimumVersion": "1.0.0"
+    }
+  ]
+}

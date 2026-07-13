@@ -1,0 +1,21 @@
+{
+  "Name": "[MFM] Sebastian Stood Up - Farewell Letter",
+  "Author": "Luyisha & Antigravity",
+  "Version": "1.0.0",
+  "Description": "Adds the farewell letter from Sebastian when he decides to leave Pelican Town.",
+  "UniqueID": "Luyisha.SebastianStoodUp.MFM",
+  "MinimumApiVersion": "3.8.0",
+  "Dependencies": [
+    {
+      "UniqueID": "DIGUS.MailFrameworkMod"
+    },
+    {
+      "UniqueID": "Luyisha.SebastianStoodUpHelper",
+      "IsRequired": false
+    }
+  ],
+  "ContentPackFor": {
+    "UniqueID": "DIGUS.MailFrameworkMod",
+    "MinimumVersion": "1.16.0"
+  }
+}

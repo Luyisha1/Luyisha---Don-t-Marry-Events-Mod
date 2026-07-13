@@ -1,0 +1,77 @@
+{
+  "Format": "2.0.0",
+  "Changes": [
+    // --- 1. PATCH THE EVENT SCRIPT TO ADD CUSTOM MAIL FLAGS ---
+    {
+      "Action": "EditData",
+      "Target": "Data/Events/FarmHouse",
+      "TextOperations": [
+        {
+          "Operation": "ReplaceDelimited",
+          "Target": ["Entries", "99123471/{{Luyisha.TokenProvider/ConditionSebastian}}"],
+          "Delimiter": "\\",
+          "Replace": "mailReceived LuyishaOptionReject_Sebastian",
+          "Value": "mailReceived LuyishaOptionReject_Sebastian\\mailReceived LuyishaSebastianRejected"
+        },
+        {
+          "Operation": "ReplaceDelimited",
+          "Target": ["Entries", "99123471/{{Luyisha.TokenProvider/ConditionSebastian}}"],
+          "Delimiter": "\\",
+          "Replace": "mailReceived LuyishaOptionThree_Sebastian",
+          "Value": "mailReceived LuyishaOptionThree_Sebastian\\mailReceived LuyishaSebastianRejected"
+        }
+      ]
+    },
+
+    // --- 2. SEBASTIAN IS GONE (IsGone: true) ---
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Fields": {
+        "Sebastian": {
+          "Home": [
+            {
+              "Map": "Temp",
+              "Tile": {
+                "X": 0,
+                "Y": 0
+              },
+              "Direction": "down"
+            }
+          ],
+          "Calendar": "Hidden",
+          "SocialTab": "Hidden"
+        }
+      },
+      "When": {
+        "Luyisha.SebastianStoodUpHelper/IsGone": "true"
+      }
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/Schedules/Sebastian",
+      "FromFile": "assets/empty_schedule.json",
+      "When": {
+        "Luyisha.SebastianStoodUpHelper/IsGone": "true"
+      }
+    },
+
+    // --- 3. SEBASTIAN RETURNS (HasReturned: true) ---
+    {
+      "Action": "Load",
+      "Target": "Characters/Sebastian",
+      "FromFile": "assets/sebastian_sprites.png",
+      "When": {
+        "Luyisha.SebastianStoodUpHelper/HasReturned": "true"
+      }
+    },
+    {
+      "Action": "Load",
+      "Target": "Portraits/Sebastian",
+      "FromFile": "assets/sebastian_portraits.png",
+      "When": {
+        "Luyisha.SebastianStoodUpHelper/HasReturned": "true"
+      }
+    }
+  ]
+}

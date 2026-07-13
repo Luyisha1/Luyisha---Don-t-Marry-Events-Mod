@@ -1,0 +1,15 @@
+{
+  "Name": "Sebastian Stood Up Helper",
+  "Author": "Luyisha & Antigravity",
+  "Version": "1.0.0",
+  "Description": "C# SMAPI helper that handles departure dates, tracks days elapsed, and registers Content Patcher tokens.",
+  "UniqueID": "Luyisha.SebastianStoodUpHelper",
+  "EntryDll": "SebastianStoodUpHelper.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    {
+      "UniqueID": "Pathoschild.ContentPatcher",
+      "MinimumVersion": "2.0.0"
+    }
+  ]
+}

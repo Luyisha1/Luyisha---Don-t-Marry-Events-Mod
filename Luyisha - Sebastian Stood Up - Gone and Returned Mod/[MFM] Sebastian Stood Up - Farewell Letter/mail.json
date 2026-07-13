@@ -1,0 +1,10 @@
+[
+  {
+    "Id": "Luyisha.SebastianFarewell",
+    "Text": "@,^Necesito despejar mi mente. Lo que pasó la noche antes de tu boda... Simplemente no puedo quedarme en Pueblo Pelícano ahora mismo. Me voy a Ciudad Zuzu. No sé cuándo regresaré, tal vez en un año. Por favor, no me busques.^- Sebastian",
+    "MailReceived": [ "LuyishaSebastianLeft" ],
+    "MailNotReceived": [ "Luyisha.SebastianFarewell" ],
+    "WhichBG": 0,
+    "TextColor": -1
+  }
+]
